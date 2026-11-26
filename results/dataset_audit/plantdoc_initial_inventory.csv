@@ -1,0 +1,56 @@
+split,class_name,image_count
+train,Apple Scab Leaf,83
+train,Apple leaf,82
+train,Apple rust leaf,79
+train,Bell_pepper leaf,53
+train,Bell_pepper leaf spot,62
+train,Blueberry leaf,106
+train,Cherry leaf,47
+train,Corn Gray leaf spot,64
+train,Corn leaf blight,180
+train,Corn rust leaf,106
+train,Peach leaf,103
+train,Potato leaf early blight,109
+train,Potato leaf late blight,97
+train,Raspberry leaf,112
+train,Soyabean leaf,57
+train,Squash Powdery mildew leaf,124
+train,Strawberry leaf,88
+train,Tomato Early blight leaf,79
+train,Tomato Septoria leaf spot,140
+train,Tomato leaf,55
+train,Tomato leaf bacterial spot,101
+train,Tomato leaf late blight,101
+train,Tomato leaf mosaic virus,44
+train,Tomato leaf yellow virus,70
+train,Tomato mold leaf,85
+train,Tomato two spotted spider mites leaf,2
+train,grape leaf,57
+train,grape leaf black rot,56
+test,Apple Scab Leaf,10
+test,Apple leaf,9
+test,Apple rust leaf,10
+test,Bell_pepper leaf,8
+test,Bell_pepper leaf spot,9
+test,Blueberry leaf,11
+test,Cherry leaf,10
+test,Corn Gray leaf spot,4
+test,Corn leaf blight,12
+test,Corn rust leaf,10
+test,Peach leaf,9
+test,Potato leaf early blight,8
+test,Potato leaf late blight,8
+test,Raspberry leaf,7
+test,Soyabean leaf,8
+test,Squash Powdery mildew leaf,6
+test,Strawberry leaf,8
+test,Tomato Early blight leaf,9
+test,Tomato Septoria leaf spot,11
+test,Tomato leaf,8
+test,Tomato leaf bacterial spot,9
+test,Tomato leaf late blight,10
+test,Tomato leaf mosaic virus,10
+test,Tomato leaf yellow virus,6
+test,Tomato mold leaf,6
+test,grape leaf,12
+test,grape leaf black rot,8

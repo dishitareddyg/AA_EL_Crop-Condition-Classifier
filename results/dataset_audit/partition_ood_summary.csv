@@ -1,0 +1,8 @@
+ood_type,partition,images,leaf_groups
+none,test,6620,2681
+none,train,30892,12527
+none,validation,6561,2686
+unknown_disease,test,1625,708
+unknown_disease,validation,1644,707
+unknown_species,test,3314,335
+unknown_species,validation,3278,334

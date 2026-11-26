@@ -1,0 +1,33 @@
+{
+    "species_ood": {
+        "AUROC": 0.9771293514512736,
+        "AUPR": 0.9349930496267953,
+        "FPR95": 0.08368708308065494,
+        "Threshold": -7.540989875793457,
+        "Known_acceptance": 0.946876895087932,
+        "OOD_detection": 0.9013277006638504
+    },
+    "condition_ood": {
+        "AUROC": 0.8440767371601208,
+        "AUPR": 0.6625107856673703,
+        "FPR95": 0.7060422960725076,
+        "Threshold": -11.054272651672363,
+        "Known_acceptance": 0.9459214501510574,
+        "OOD_detection": 0.5236923076923077
+    },
+    "classification": {
+        "species_accuracy": 0.9992447129909365,
+        "species_balanced_accuracy": 0.9984782357630894,
+        "species_macro_f1": 0.998722499288591,
+        "condition_accuracy": 0.9978851963746224,
+        "condition_balanced_accuracy": 0.9983725578063466,
+        "condition_macro_f1": 0.9980253695231461
+    },
+    "test_samples": {
+        "known_conditions": 6620,
+        "unknown_species": 3314,
+        "unknown_diseases": 1625,
+        "total": 11559
+    },
+    "thresholds_frozen_before_test": true
+}

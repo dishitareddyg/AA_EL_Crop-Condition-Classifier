@@ -1,0 +1,56 @@
+{
+    "known_acceptance_target": 0.95,
+    "threshold_rule": "95th percentile of known validation OOD scores",
+    "species_thresholds": {
+        "species_msp": {
+            "threshold": 0.001132330158725381,
+            "known_rejection_rate": 0.05009140767824497,
+            "known_acceptance_rate": 0.9499085923217551,
+            "ood_detection_rate": 0.8444173276388042
+        },
+        "species_energy": {
+            "threshold": -7.540989875793457,
+            "known_rejection_rate": 0.05009140767824497,
+            "known_acceptance_rate": 0.9499085923217551,
+            "ood_detection_rate": 0.8849908480780964
+        },
+        "species_prototype_distance": {
+            "threshold": 0.5232390761375427,
+            "known_rejection_rate": 0.05009140767824497,
+            "known_acceptance_rate": 0.9499085923217551,
+            "ood_detection_rate": 0.187614399023795
+        },
+        "species_hybrid": {
+            "threshold": 1.6585252285003662,
+            "known_rejection_rate": 0.05009140767824497,
+            "known_acceptance_rate": 0.9499085923217551,
+            "ood_detection_rate": 0.851738865161684
+        }
+    },
+    "condition_thresholds": {
+        "condition_msp": {
+            "threshold": 0.00014734268188476562,
+            "known_rejection_rate": 0.04999237921048621,
+            "known_acceptance_rate": 0.9500076207895138,
+            "ood_detection_rate": 0.48479318734793186
+        },
+        "condition_energy": {
+            "threshold": -11.054272651672363,
+            "known_rejection_rate": 0.04999237921048621,
+            "known_acceptance_rate": 0.9500076207895138,
+            "ood_detection_rate": 0.5030413625304136
+        },
+        "condition_prototype_distance": {
+            "threshold": 0.1999480128288269,
+            "known_rejection_rate": 0.04999237921048621,
+            "known_acceptance_rate": 0.9500076207895138,
+            "ood_detection_rate": 0.38564476885644766
+        },
+        "condition_hybrid": {
+            "threshold": 1.7245042324066162,
+            "known_rejection_rate": 0.04999237921048621,
+            "known_acceptance_rate": 0.9500076207895138,
+            "ood_detection_rate": 0.45742092457420924
+        }
+    }
+}
