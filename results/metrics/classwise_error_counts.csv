@@ -1,0 +1,3 @@
+task,total_images,incorrect_predictions,correct_predictions
+Species,6620,5,6615
+Joint species-condition,6620,14,6606

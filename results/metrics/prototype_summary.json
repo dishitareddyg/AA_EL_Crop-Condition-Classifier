@@ -1,0 +1,8 @@
+{
+    "species_prototypes": 11,
+    "condition_prototypes": 31,
+    "feature_dimension": 1280,
+    "species_support_min": 808,
+    "condition_support_min": 108,
+    "total_training_samples": 30892
+}

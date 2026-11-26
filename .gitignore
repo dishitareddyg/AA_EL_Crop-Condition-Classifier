@@ -1,0 +1,33 @@
+# Credentials and environment files
+.env
+.env.*
+*.pem
+*.key
+*token*
+*secret*
+
+# Python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# Data and caches
+data/raw/
+data/processed/
+data/hf_cache/
+.cache/
+.cache_huggingface/
+
+# Temporary experiment outputs
+*.tmp
+*.log
+.DS_Store
+Thumbs.db
+
+# Large intermediate arrays (retain selected compact diagnostic arrays)
+results/metrics/training_features.npz
+results/metrics/final_test_outputs.npz
+results/metrics/known_validation_outputs.npz
+results/metrics/ood_validation_outputs.npz

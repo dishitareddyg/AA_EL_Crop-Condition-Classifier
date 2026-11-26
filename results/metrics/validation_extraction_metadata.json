@@ -1,0 +1,10 @@
+{
+    "model": "EfficientNet-B0 multitask",
+    "best_epoch": 21,
+    "known_validation_samples": 6561,
+    "ood_validation_samples": 4922,
+    "feature_dimension": 1280,
+    "species_classes": 11,
+    "condition_classes": 31,
+    "test_data_used": false
+}

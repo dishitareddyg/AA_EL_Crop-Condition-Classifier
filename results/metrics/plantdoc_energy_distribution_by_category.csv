@@ -1,0 +1,4 @@
+evaluation_category,image_count,species_energy_mean,species_energy_std,species_energy_median,condition_energy_mean,condition_energy_std,condition_energy_median
+known_condition,167,-4.5723,2.7462,-3.984,-5.4048,2.0271,-5.2762
+unknown_disease,31,-5.1842,3.5595,-4.2271,-6.0231,3.0304,-5.7261
+unknown_species,26,-3.3669,1.1802,-3.306,-4.4309,1.1559,-4.2931
