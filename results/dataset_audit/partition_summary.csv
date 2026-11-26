@@ -1,4 +1,0 @@
-partition,images,leaf_groups,species,condition_classes
-test,11559,3724,13,21
-train,30892,12527,11,18
-validation,11483,3727,13,21
