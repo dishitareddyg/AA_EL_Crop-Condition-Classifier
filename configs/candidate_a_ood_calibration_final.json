@@ -1,0 +1,20 @@
+{
+    "species": {
+        "method": "Energy",
+        "threshold": -1.7346755266189575,
+        "known_samples": 317,
+        "unknown_samples": 275,
+        "known_rejection_rate": 0.050473186119873815,
+        "known_acceptance_rate": 0.9495268138801262,
+        "unknown_rejection_rate": 0.18181818181818182
+    },
+    "condition": {
+        "method": "Prototype distance",
+        "threshold": 0.4857742488384247,
+        "known_samples": 317,
+        "unknown_samples": 60,
+        "known_rejection_rate": 0.050473186119873815,
+        "known_acceptance_rate": 0.9495268138801262,
+        "unknown_rejection_rate": 0.05
+    }
+}

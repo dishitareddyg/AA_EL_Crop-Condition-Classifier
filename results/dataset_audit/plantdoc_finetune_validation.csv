@@ -1,0 +1,378 @@
+image_path,plantdoc_class,evaluation_category,species_label,condition_label
+/kaggle/working/plantdoc_restore/PlantDoc-Dataset-5467f6012d78d1c446145d5f582da6096f852ae8/train/Potato leaf late blight/late.jpg,Potato leaf late blight,known_condition,7,17
+/kaggle/working/plantdoc_restore/PlantDoc-Dataset-5467f6012d78d1c446145d5f582da6096f852ae8/train/Tomato Early blight leaf/early_blight_spots_l.jpg,Tomato Early blight leaf,unknown_disease,10,-1
+/kaggle/working/plantdoc_restore/PlantDoc-Dataset-5467f6012d78d1c446145d5f582da6096f852ae8/train/Potato leaf early blight/Potato-Blight-on-Leaves.jpg,Potato leaf early blight,unknown_disease,7,-1
+/kaggle/working/plantdoc_restore/PlantDoc-Dataset-5467f6012d78d1c446145d5f582da6096f852ae8/train/Tomato Septoria leaf spot/classic-septoria.jpg,Tomato Septoria leaf spot,known_condition,10,26
+/kaggle/working/plantdoc_restore/PlantDoc-Dataset-5467f6012d78d1c446145d5f582da6096f852ae8/train/Squash Powdery mildew leaf/cucurbit-squash_powdery-mildew-2L.jpg,Squash Powdery mildew leaf,known_condition,8,19
+/kaggle/working/plantdoc_restore/PlantDoc-Dataset-5467f6012d78d1c446145d5f582da6096f852ae8/train/Corn Gray leaf spot/1355.51grayleafspot.jpg,Corn Gray leaf spot,unknown_disease,2,-1
+/kaggle/working/plantdoc_restore/PlantDoc-Dataset-5467f6012d78d1c446145d5f582da6096f852ae8/train/Corn Gray leaf spot/7176752.jpeg?351.jpg,Corn Gray leaf spot,unknown_disease,2,-1
+/kaggle/working/plantdoc_restore/PlantDoc-Dataset-5467f6012d78d1c446145d5f582da6096f852ae8/train/Tomato mold leaf/8915974546_00664cefe3_z.jpg,Tomato mold leaf,known_condition,10,25
+/kaggle/working/plantdoc_restore/PlantDoc-Dataset-5467f6012d78d1c446145d5f582da6096f852ae8/train/grape leaf black rot/0gb.jpg,grape leaf black rot,known_condition,3,9
+/kaggle/working/plantdoc_restore/PlantDoc-Dataset-5467f6012d78d1c446145d5f582da6096f852ae8/train/Peach leaf/peach-leaves-26807890.jpg,Peach leaf,known_condition,5,14
+/kaggle/working/plantdoc_restore/PlantDoc-Dataset-5467f6012d78d1c446145d5f582da6096f852ae8/train/Tomato leaf late blight/late-blight-TomC2-10.jpg,Tomato leaf late blight,known_condition,10,24
+/kaggle/working/plantdoc_restore/PlantDoc-Dataset-5467f6012d78d1c446145d5f582da6096f852ae8/train/Tomato leaf late blight/gardening-moisture-lateblight-tomato-leaf.jpg,Tomato leaf late blight,known_condition,10,24
+/kaggle/working/plantdoc_restore/PlantDoc-Dataset-5467f6012d78d1c446145d5f582da6096f852ae8/train/Tomato leaf late blight/Tomato_Blight_Leaves.JPG.jpg,Tomato leaf late blight,known_condition,10,24
+/kaggle/working/plantdoc_restore/PlantDoc-Dataset-5467f6012d78d1c446145d5f582da6096f852ae8/train/Strawberry leaf/bfeba4aaa5a042494590b027686e1d16.jpg,Strawberry leaf,known_condition,9,21
+/kaggle/working/plantdoc_restore/PlantDoc-Dataset-5467f6012d78d1c446145d5f582da6096f852ae8/train/Apple Scab Leaf/scab_large.jpg,Apple Scab Leaf,known_condition,0,0
+/kaggle/working/plantdoc_restore/PlantDoc-Dataset-5467f6012d78d1c446145d5f582da6096f852ae8/train/Tomato leaf bacterial spot/Leaf%2Bspot%2B1000.jpg,Tomato leaf bacterial spot,known_condition,10,22
+/kaggle/working/plantdoc_restore/PlantDoc-Dataset-5467f6012d78d1c446145d5f582da6096f852ae8/train/Tomato Septoria leaf spot/tomato-early-blight-e1437503226856.jpg,Tomato Septoria leaf spot,known_condition,10,26
+/kaggle/working/plantdoc_restore/PlantDoc-Dataset-5467f6012d78d1c446145d5f582da6096f852ae8/train/Bell_pepper leaf spot/05.jpg,Bell_pepper leaf spot,known_condition,6,15
+/kaggle/working/plantdoc_restore/PlantDoc-Dataset-5467f6012d78d1c446145d5f582da6096f852ae8/train/Tomato leaf mosaic virus/tomato-mosaic-virus-disease-on-260nw-559799638.jpg,Tomato leaf mosaic virus,unknown_disease,10,-1
+/kaggle/working/plantdoc_restore/PlantDoc-Dataset-5467f6012d78d1c446145d5f582da6096f852ae8/train/Tomato Early blight leaf/Early+Blight+-+Tomatoes.jpg,Tomato Early blight leaf,unknown_disease,10,-1
+/kaggle/working/plantdoc_restore/PlantDoc-Dataset-5467f6012d78d1c446145d5f582da6096f852ae8/train/Squash Powdery mildew leaf/bfb5b4fb0d9a0dbe476ca7002b41fe4d.jpg,Squash Powdery mildew leaf,known_condition,8,19
+/kaggle/working/plantdoc_restore/PlantDoc-Dataset-5467f6012d78d1c446145d5f582da6096f852ae8/train/Peach leaf/stock-photo-peach-leaf-isolated-363604259.jpg,Peach leaf,known_condition,5,14
+/kaggle/working/plantdoc_restore/PlantDoc-Dataset-5467f6012d78d1c446145d5f582da6096f852ae8/train/Corn rust leaf/sevc.jpg,Corn rust leaf,known_condition,2,6
+/kaggle/working/plantdoc_restore/PlantDoc-Dataset-5467f6012d78d1c446145d5f582da6096f852ae8/train/Apple rust leaf/quince5_600px.jpg,Apple rust leaf,known_condition,0,2
+/kaggle/working/plantdoc_restore/PlantDoc-Dataset-5467f6012d78d1c446145d5f582da6096f852ae8/train/Cherry leaf/100_4608.jpg,Cherry leaf,known_condition,1,5
+/kaggle/working/plantdoc_restore/PlantDoc-Dataset-5467f6012d78d1c446145d5f582da6096f852ae8/train/grape leaf black rot/bad_grapes21.jpg,grape leaf black rot,known_condition,3,9
+/kaggle/working/plantdoc_restore/PlantDoc-Dataset-5467f6012d78d1c446145d5f582da6096f852ae8/train/grape leaf black rot/220px-Guignardia_bidwellii_08.jpg,grape leaf black rot,known_condition,3,9
+/kaggle/working/plantdoc_restore/PlantDoc-Dataset-5467f6012d78d1c446145d5f582da6096f852ae8/train/Tomato leaf yellow virus/latest?cb=20100719124603.jpg,Tomato leaf yellow virus,known_condition,10,29
+/kaggle/working/plantdoc_restore/PlantDoc-Dataset-5467f6012d78d1c446145d5f582da6096f852ae8/train/Apple Scab Leaf/Apple_scab_symptoms_on_leaf.jpg,Apple Scab Leaf,known_condition,0,0
+/kaggle/working/plantdoc_restore/PlantDoc-Dataset-5467f6012d78d1c446145d5f582da6096f852ae8/train/Potato leaf late blight/Blog-3.jpg,Potato leaf late blight,known_condition,7,17
+/kaggle/working/plantdoc_restore/PlantDoc-Dataset-5467f6012d78d1c446145d5f582da6096f852ae8/train/Peach leaf/peach-leaves-isolated-white-background-43668233.jpg,Peach leaf,known_condition,5,14
+/kaggle/working/plantdoc_restore/PlantDoc-Dataset-5467f6012d78d1c446145d5f582da6096f852ae8/train/Tomato leaf bacterial spot/photo-764060.JPG.jpg,Tomato leaf bacterial spot,known_condition,10,22
+/kaggle/working/plantdoc_restore/PlantDoc-Dataset-5467f6012d78d1c446145d5f582da6096f852ae8/train/Corn Gray leaf spot/gray_leaf_spot_developing.jpg,Corn Gray leaf spot,unknown_disease,2,-1
+/kaggle/working/plantdoc_restore/PlantDoc-Dataset-5467f6012d78d1c446145d5f582da6096f852ae8/train/Corn rust leaf/37310253806_04fee91918_b.jpg,Corn rust leaf,known_condition,2,6
+/kaggle/working/plantdoc_restore/PlantDoc-Dataset-5467f6012d78d1c446145d5f582da6096f852ae8/train/Tomato leaf/1688.jpg,Tomato leaf,known_condition,10,30
+/kaggle/working/plantdoc_restore/PlantDoc-Dataset-5467f6012d78d1c446145d5f582da6096f852ae8/train/Potato leaf late blight/b3a52d4eda0deedc34260c4dee847a5b.jpg,Potato leaf late blight,known_condition,7,17
+/kaggle/working/plantdoc_restore/PlantDoc-Dataset-5467f6012d78d1c446145d5f582da6096f852ae8/train/Tomato mold leaf/5830204360_757cd7fdfc_z.jpg,Tomato mold leaf,known_condition,10,25
+/kaggle/working/plantdoc_restore/PlantDoc-Dataset-5467f6012d78d1c446145d5f582da6096f852ae8/train/Tomato mold leaf/tomato-leaf-2.jpg,Tomato mold leaf,known_condition,10,25
+/kaggle/working/plantdoc_restore/PlantDoc-Dataset-5467f6012d78d1c446145d5f582da6096f852ae8/train/Strawberry leaf/4719232-strawberry-with-green-leaves-and-flower-isolated-on-white-background.jpg,Strawberry leaf,known_condition,9,21
+/kaggle/working/plantdoc_restore/PlantDoc-Dataset-5467f6012d78d1c446145d5f582da6096f852ae8/train/Potato leaf early blight/early-blight-cmyk-opt.jpeg.jpg,Potato leaf early blight,unknown_disease,7,-1
+/kaggle/working/plantdoc_restore/PlantDoc-Dataset-5467f6012d78d1c446145d5f582da6096f852ae8/train/Cherry leaf/canada-red-cherry-leaves.jpg,Cherry leaf,known_condition,1,5
+/kaggle/working/plantdoc_restore/PlantDoc-Dataset-5467f6012d78d1c446145d5f582da6096f852ae8/train/Tomato leaf bacterial spot/Jeter%20Mtn%20Farm_7053.JPG.jpg,Tomato leaf bacterial spot,known_condition,10,22
+/kaggle/working/plantdoc_restore/PlantDoc-Dataset-5467f6012d78d1c446145d5f582da6096f852ae8/train/Potato leaf late blight/late_blight_potato_leaf_500.jpg,Potato leaf late blight,known_condition,7,17
+/kaggle/working/plantdoc_restore/PlantDoc-Dataset-5467f6012d78d1c446145d5f582da6096f852ae8/train/Squash Powdery mildew leaf/white-mold-on-squash-plants-powdery-mildew-on-plant-leaves-how-to-get-rid-of-white-mold-on-squash-plants-white-mold-on-squash-plants.jpg,Squash Powdery mildew leaf,known_condition,8,19
+/kaggle/working/plantdoc_restore/PlantDoc-Dataset-5467f6012d78d1c446145d5f582da6096f852ae8/train/Corn rust leaf/corn-rust-6_19_17-image.jpg,Corn rust leaf,known_condition,2,6
+/kaggle/working/plantdoc_restore/PlantDoc-Dataset-5467f6012d78d1c446145d5f582da6096f852ae8/train/Tomato Early blight leaf/FS547-2-big.jpg,Tomato Early blight leaf,unknown_disease,10,-1
+/kaggle/working/plantdoc_restore/PlantDoc-Dataset-5467f6012d78d1c446145d5f582da6096f852ae8/train/Tomato Early blight leaf/tomato_blight_early.jpg,Tomato Early blight leaf,unknown_disease,10,-1
+/kaggle/working/plantdoc_restore/PlantDoc-Dataset-5467f6012d78d1c446145d5f582da6096f852ae8/train/Strawberry leaf/berry-strawberry-leaf-flower-set-isolated-white-background-47595687.jpg,Strawberry leaf,known_condition,9,21
+/kaggle/working/plantdoc_restore/PlantDoc-Dataset-5467f6012d78d1c446145d5f582da6096f852ae8/train/Tomato leaf bacterial spot/Bacterial+Spot+-+Tomatoes.jpg,Tomato leaf bacterial spot,known_condition,10,22
+/kaggle/working/plantdoc_restore/PlantDoc-Dataset-5467f6012d78d1c446145d5f582da6096f852ae8/train/Apple rust leaf/Cedar_apple_rust_on_crab_apple_leaf_upper_surface.JPG.jpg,Apple rust leaf,known_condition,0,2
+/kaggle/working/plantdoc_restore/PlantDoc-Dataset-5467f6012d78d1c446145d5f582da6096f852ae8/train/Peach leaf/1737796_orig.jpg,Peach leaf,known_condition,5,14
+/kaggle/working/plantdoc_restore/PlantDoc-Dataset-5467f6012d78d1c446145d5f582da6096f852ae8/train/Squash Powdery mildew leaf/Powdery-mildew-on-pumpkin-leaf-for-web.jpg,Squash Powdery mildew leaf,known_condition,8,19
+/kaggle/working/plantdoc_restore/PlantDoc-Dataset-5467f6012d78d1c446145d5f582da6096f852ae8/train/Corn Gray leaf spot/rsz0803Figure5.jpg,Corn Gray leaf spot,unknown_disease,2,-1
+/kaggle/working/plantdoc_restore/PlantDoc-Dataset-5467f6012d78d1c446145d5f582da6096f852ae8/train/Strawberry leaf/strawberry-leaves-close-up.jpg,Strawberry leaf,known_condition,9,21
+/kaggle/working/plantdoc_restore/PlantDoc-Dataset-5467f6012d78d1c446145d5f582da6096f852ae8/train/Squash Powdery mildew leaf/DSC05432.JPG.jpg,Squash Powdery mildew leaf,known_condition,8,19
+/kaggle/working/plantdoc_restore/PlantDoc-Dataset-5467f6012d78d1c446145d5f582da6096f852ae8/train/Potato leaf early blight/potato-blight-phytophthora-infestans-close-up-of-upper-surface-of-bmmrxd.jpg,Potato leaf early blight,unknown_disease,7,-1
+/kaggle/working/plantdoc_restore/PlantDoc-Dataset-5467f6012d78d1c446145d5f582da6096f852ae8/train/Corn rust leaf/Corn-Rusts-wKBishop-story-622x467.jpg,Corn rust leaf,known_condition,2,6
+/kaggle/working/plantdoc_restore/PlantDoc-Dataset-5467f6012d78d1c446145d5f582da6096f852ae8/train/Tomato mold leaf/Leaf-mold-caused-by-the-fungal-pathogen-Passalore-fulva-in-tomatoes.jpg,Tomato mold leaf,known_condition,10,25
+/kaggle/working/plantdoc_restore/PlantDoc-Dataset-5467f6012d78d1c446145d5f582da6096f852ae8/train/Tomato leaf bacterial spot/bacterial-spot-of-tomato-7-638.jpg,Tomato leaf bacterial spot,known_condition,10,22
+/kaggle/working/plantdoc_restore/PlantDoc-Dataset-5467f6012d78d1c446145d5f582da6096f852ae8/train/Bell_pepper leaf/shutterstock_443115826.jpg,Bell_pepper leaf,known_condition,6,16
+/kaggle/working/plantdoc_restore/PlantDoc-Dataset-5467f6012d78d1c446145d5f582da6096f852ae8/train/Apple leaf/stock-photo-apple-leaves-set-isolated-on-white-271652246.jpg,Apple leaf,known_condition,0,3
+/kaggle/working/plantdoc_restore/PlantDoc-Dataset-5467f6012d78d1c446145d5f582da6096f852ae8/train/Tomato mold leaf/23601051_1572608349449262_2029169498_o.jpg,Tomato mold leaf,known_condition,10,25
+/kaggle/working/plantdoc_restore/PlantDoc-Dataset-5467f6012d78d1c446145d5f582da6096f852ae8/train/Corn rust leaf/corn_rust1_l.jpg,Corn rust leaf,known_condition,2,6
+/kaggle/working/plantdoc_restore/PlantDoc-Dataset-5467f6012d78d1c446145d5f582da6096f852ae8/train/Tomato leaf bacterial spot/BCH%20small%20thumbnail%20for%20upload%20%2814%29.jpg,Tomato leaf bacterial spot,known_condition,10,22
+/kaggle/working/plantdoc_restore/PlantDoc-Dataset-5467f6012d78d1c446145d5f582da6096f852ae8/train/Bell_pepper leaf/CMZEb.jpg,Bell_pepper leaf,known_condition,6,16
+/kaggle/working/plantdoc_restore/PlantDoc-Dataset-5467f6012d78d1c446145d5f582da6096f852ae8/train/Tomato leaf bacterial spot/photo-1.jpg,Tomato leaf bacterial spot,known_condition,10,22
+/kaggle/working/plantdoc_restore/PlantDoc-Dataset-5467f6012d78d1c446145d5f582da6096f852ae8/train/Squash Powdery mildew leaf/file.php?id=16321&t=1.jpg,Squash Powdery mildew leaf,known_condition,8,19
+/kaggle/working/plantdoc_restore/PlantDoc-Dataset-5467f6012d78d1c446145d5f582da6096f852ae8/train/Potato leaf late blight/2976_1600.jpg,Potato leaf late blight,known_condition,7,17
+/kaggle/working/plantdoc_restore/PlantDoc-Dataset-5467f6012d78d1c446145d5f582da6096f852ae8/train/Bell_pepper leaf/Bell-pepper-plant.JPG.jpg,Bell_pepper leaf,known_condition,6,16
+/kaggle/working/plantdoc_restore/PlantDoc-Dataset-5467f6012d78d1c446145d5f582da6096f852ae8/train/Corn rust leaf/web1_cusoutherncornrust.jpg,Corn rust leaf,known_condition,2,6
+/kaggle/working/plantdoc_restore/PlantDoc-Dataset-5467f6012d78d1c446145d5f582da6096f852ae8/train/Potato leaf late blight/PotatoLateBlight2.jpg,Potato leaf late blight,known_condition,7,17
+/kaggle/working/plantdoc_restore/PlantDoc-Dataset-5467f6012d78d1c446145d5f582da6096f852ae8/train/Tomato leaf mosaic virus/image018.jpg,Tomato leaf mosaic virus,unknown_disease,10,-1
+/kaggle/working/plantdoc_restore/PlantDoc-Dataset-5467f6012d78d1c446145d5f582da6096f852ae8/train/Apple Scab Leaf/AppleScab03.jpg,Apple Scab Leaf,known_condition,0,0
+/kaggle/working/plantdoc_restore/PlantDoc-Dataset-5467f6012d78d1c446145d5f582da6096f852ae8/train/Tomato leaf yellow virus/072.jpg,Tomato leaf yellow virus,known_condition,10,29
+/kaggle/working/plantdoc_restore/PlantDoc-Dataset-5467f6012d78d1c446145d5f582da6096f852ae8/train/Corn Gray leaf spot/2013Corn_GrayLeafSpot_0815_0003.JPG.jpg,Corn Gray leaf spot,unknown_disease,2,-1
+/kaggle/working/plantdoc_restore/PlantDoc-Dataset-5467f6012d78d1c446145d5f582da6096f852ae8/train/grape leaf/10178grape_leaf.jpg,grape leaf,known_condition,3,11
+/kaggle/working/plantdoc_restore/PlantDoc-Dataset-5467f6012d78d1c446145d5f582da6096f852ae8/train/Potato leaf early blight/potatolb_full_leafx1200.jpg,Potato leaf early blight,unknown_disease,7,-1
+/kaggle/working/plantdoc_restore/PlantDoc-Dataset-5467f6012d78d1c446145d5f582da6096f852ae8/train/Squash Powdery mildew leaf/8%2BPowdery%2Bmildew%2Bzucchini-1.JPG.jpg,Squash Powdery mildew leaf,known_condition,8,19
+/kaggle/working/plantdoc_restore/PlantDoc-Dataset-5467f6012d78d1c446145d5f582da6096f852ae8/train/Squash Powdery mildew leaf/photo4.jpg,Squash Powdery mildew leaf,known_condition,8,19
+/kaggle/working/plantdoc_restore/PlantDoc-Dataset-5467f6012d78d1c446145d5f582da6096f852ae8/train/Potato leaf early blight/Early_Blight_of_Tomato177.jpg,Potato leaf early blight,unknown_disease,7,-1
+/kaggle/working/plantdoc_restore/PlantDoc-Dataset-5467f6012d78d1c446145d5f582da6096f852ae8/train/Apple Scab Leaf/crabapple%20scab%20Snowdrift%201%20Crab%206-24-16.JPG.jpg,Apple Scab Leaf,known_condition,0,0
+/kaggle/working/plantdoc_restore/PlantDoc-Dataset-5467f6012d78d1c446145d5f582da6096f852ae8/train/Tomato leaf/Fig-2.jpg,Tomato leaf,known_condition,10,30
+/kaggle/working/plantdoc_restore/PlantDoc-Dataset-5467f6012d78d1c446145d5f582da6096f852ae8/train/Apple leaf/June%2B2010%2B022.JPG.jpg,Apple leaf,known_condition,0,3
+/kaggle/working/plantdoc_restore/PlantDoc-Dataset-5467f6012d78d1c446145d5f582da6096f852ae8/train/Tomato Early blight leaf/early%20blight%20%283%29.jpg?itok=UMYWI0xr.jpg,Tomato Early blight leaf,unknown_disease,10,-1
+/kaggle/working/plantdoc_restore/PlantDoc-Dataset-5467f6012d78d1c446145d5f582da6096f852ae8/train/Apple rust leaf/P1020430.jpg,Apple rust leaf,known_condition,0,2
+/kaggle/working/plantdoc_restore/PlantDoc-Dataset-5467f6012d78d1c446145d5f582da6096f852ae8/train/Tomato Septoria leaf spot/Septoria-Tomato.jpg,Tomato Septoria leaf spot,known_condition,10,26
+/kaggle/working/plantdoc_restore/PlantDoc-Dataset-5467f6012d78d1c446145d5f582da6096f852ae8/train/Apple Scab Leaf/schurft.jpg,Apple Scab Leaf,known_condition,0,0
+/kaggle/working/plantdoc_restore/PlantDoc-Dataset-5467f6012d78d1c446145d5f582da6096f852ae8/train/Apple rust leaf/apples_rusts+apple-scab.jpg,Apple rust leaf,known_condition,0,2
+/kaggle/working/plantdoc_restore/PlantDoc-Dataset-5467f6012d78d1c446145d5f582da6096f852ae8/train/Peach leaf/0pe.jpg,Peach leaf,known_condition,5,14
+/kaggle/working/plantdoc_restore/PlantDoc-Dataset-5467f6012d78d1c446145d5f582da6096f852ae8/train/grape leaf/Wild_Grape_Leaf.jpg,grape leaf,known_condition,3,11
+/kaggle/working/plantdoc_restore/PlantDoc-Dataset-5467f6012d78d1c446145d5f582da6096f852ae8/train/Corn Gray leaf spot/IMG_6802%2B%25282%2529.JPG.jpg,Corn Gray leaf spot,unknown_disease,2,-1
+/kaggle/working/plantdoc_restore/PlantDoc-Dataset-5467f6012d78d1c446145d5f582da6096f852ae8/train/Corn rust leaf/Figure-4-stripe-rust.jpg,Corn rust leaf,known_condition,2,6
+/kaggle/working/plantdoc_restore/PlantDoc-Dataset-5467f6012d78d1c446145d5f582da6096f852ae8/train/Potato leaf early blight/potatoearlyblightcloseup_pdc.jpg,Potato leaf early blight,unknown_disease,7,-1
+/kaggle/working/plantdoc_restore/PlantDoc-Dataset-5467f6012d78d1c446145d5f582da6096f852ae8/train/Tomato Septoria leaf spot/slide21-n.jpg,Tomato Septoria leaf spot,known_condition,10,26
+/kaggle/working/plantdoc_restore/PlantDoc-Dataset-5467f6012d78d1c446145d5f582da6096f852ae8/train/Corn Gray leaf spot/2015Corn_Hail_Taylor_PH%2B%25282%2529.JPG.jpg,Corn Gray leaf spot,unknown_disease,2,-1
+/kaggle/working/plantdoc_restore/PlantDoc-Dataset-5467f6012d78d1c446145d5f582da6096f852ae8/train/Tomato Septoria leaf spot/septoria-leaf-spot-tomatoes2x2400-202yoxg.jpg,Tomato Septoria leaf spot,known_condition,10,26
+/kaggle/working/plantdoc_restore/PlantDoc-Dataset-5467f6012d78d1c446145d5f582da6096f852ae8/train/Apple leaf/stock-photo-apple-leaves-isolated-on-white-background-326520134.jpg,Apple leaf,known_condition,0,3
+/kaggle/working/plantdoc_restore/PlantDoc-Dataset-5467f6012d78d1c446145d5f582da6096f852ae8/train/Strawberry leaf/depositphotos_6598542-Single-green-strawberry-leaf-isolated-on-white.jpg,Strawberry leaf,known_condition,9,21
+/kaggle/working/plantdoc_restore/PlantDoc-Dataset-5467f6012d78d1c446145d5f582da6096f852ae8/train/grape leaf/grape-leaves-3368435.jpg,grape leaf,known_condition,3,11
+/kaggle/working/plantdoc_restore/PlantDoc-Dataset-5467f6012d78d1c446145d5f582da6096f852ae8/train/Corn rust leaf/Corn%20Common%20Rust.png.jpg,Corn rust leaf,known_condition,2,6
+/kaggle/working/plantdoc_restore/PlantDoc-Dataset-5467f6012d78d1c446145d5f582da6096f852ae8/train/Tomato leaf bacterial spot/bacterialLeafSpot07-2jqdlmz.jpg,Tomato leaf bacterial spot,known_condition,10,22
+/kaggle/working/plantdoc_restore/PlantDoc-Dataset-5467f6012d78d1c446145d5f582da6096f852ae8/train/Tomato mold leaf/tomato_fulvia2.jpg,Tomato mold leaf,known_condition,10,25
+/kaggle/working/plantdoc_restore/PlantDoc-Dataset-5467f6012d78d1c446145d5f582da6096f852ae8/train/Apple rust leaf/stock-photo-apple-leaf-damaged-by-apple-rust-mite-a-common-arthropod-in-european-apple-orchards-galls-698959369.jpg,Apple rust leaf,known_condition,0,2
+/kaggle/working/plantdoc_restore/PlantDoc-Dataset-5467f6012d78d1c446145d5f582da6096f852ae8/train/Cherry leaf/IMG_4280.JPG.jpg,Cherry leaf,known_condition,1,5
+/kaggle/working/plantdoc_restore/PlantDoc-Dataset-5467f6012d78d1c446145d5f582da6096f852ae8/train/Corn rust leaf/corn-rust-4.jpg,Corn rust leaf,known_condition,2,6
+/kaggle/working/plantdoc_restore/PlantDoc-Dataset-5467f6012d78d1c446145d5f582da6096f852ae8/train/Tomato leaf/tomato-leaf-6291945.jpg,Tomato leaf,known_condition,10,30
+/kaggle/working/plantdoc_restore/PlantDoc-Dataset-5467f6012d78d1c446145d5f582da6096f852ae8/train/Corn rust leaf/Corn-Common-Rust.jpg,Corn rust leaf,known_condition,2,6
+/kaggle/working/plantdoc_restore/PlantDoc-Dataset-5467f6012d78d1c446145d5f582da6096f852ae8/train/Strawberry leaf/strawberry-plant.jpg,Strawberry leaf,known_condition,9,21
+/kaggle/working/plantdoc_restore/PlantDoc-Dataset-5467f6012d78d1c446145d5f582da6096f852ae8/train/Potato leaf early blight/1024px-Phytophthora_infestans_potato_%27Dor%C3%A9%27%2C_aardappelziekte_Dor%C3%A9.jpg,Potato leaf early blight,unknown_disease,7,-1
+/kaggle/working/plantdoc_restore/PlantDoc-Dataset-5467f6012d78d1c446145d5f582da6096f852ae8/train/Cherry leaf/yoshino-weeping-cherry-tree9.jpg,Cherry leaf,known_condition,1,5
+/kaggle/working/plantdoc_restore/PlantDoc-Dataset-5467f6012d78d1c446145d5f582da6096f852ae8/train/Tomato Early blight leaf/Tomato-Early-Blight-e1513806873934.jpg,Tomato Early blight leaf,unknown_disease,10,-1
+/kaggle/working/plantdoc_restore/PlantDoc-Dataset-5467f6012d78d1c446145d5f582da6096f852ae8/train/Tomato leaf bacterial spot/BCH%20medium%20thumbnail%20for%20upload%20%2814%29.jpg,Tomato leaf bacterial spot,known_condition,10,22
+/kaggle/working/plantdoc_restore/PlantDoc-Dataset-5467f6012d78d1c446145d5f582da6096f852ae8/train/Tomato Septoria leaf spot/128110613-56a6d3633df78cf7729070ad.jpg,Tomato Septoria leaf spot,known_condition,10,26
+/kaggle/working/plantdoc_restore/PlantDoc-Dataset-5467f6012d78d1c446145d5f582da6096f852ae8/train/Strawberry leaf/depositphotos_6570387-stock-photo-strawberry-leaf.jpg,Strawberry leaf,known_condition,9,21
+/kaggle/working/plantdoc_restore/PlantDoc-Dataset-5467f6012d78d1c446145d5f582da6096f852ae8/train/grape leaf black rot/Black_rot_on_grape_leaves5.jpg,grape leaf black rot,known_condition,3,9
+/kaggle/working/plantdoc_restore/PlantDoc-Dataset-5467f6012d78d1c446145d5f582da6096f852ae8/train/Tomato leaf yellow virus/TYLCV1.jpg,Tomato leaf yellow virus,known_condition,10,29
+/kaggle/working/plantdoc_restore/PlantDoc-Dataset-5467f6012d78d1c446145d5f582da6096f852ae8/train/Tomato leaf yellow virus/Tomato2.jpg,Tomato leaf yellow virus,known_condition,10,29
+/kaggle/working/plantdoc_restore/PlantDoc-Dataset-5467f6012d78d1c446145d5f582da6096f852ae8/train/Squash Powdery mildew leaf/erysiphe-or-spaerotheca-cucurbit-powdery-mildew-on-butternut-squash-f0rh86.jpg,Squash Powdery mildew leaf,known_condition,8,19
+/kaggle/working/plantdoc_restore/PlantDoc-Dataset-5467f6012d78d1c446145d5f582da6096f852ae8/train/Tomato Septoria leaf spot/caf212ccf4696675469a0beaa9e57213.jpg,Tomato Septoria leaf spot,known_condition,10,26
+/kaggle/working/plantdoc_restore/PlantDoc-Dataset-5467f6012d78d1c446145d5f582da6096f852ae8/train/Strawberry leaf/strawberryleaves-notpi.jpg,Strawberry leaf,known_condition,9,21
+/kaggle/working/plantdoc_restore/PlantDoc-Dataset-5467f6012d78d1c446145d5f582da6096f852ae8/train/Tomato Early blight leaf/8950022d45978228d5e44a35183efdb9--tomatoes-dyi.jpg,Tomato Early blight leaf,unknown_disease,10,-1
+/kaggle/working/plantdoc_restore/PlantDoc-Dataset-5467f6012d78d1c446145d5f582da6096f852ae8/train/Cherry leaf/cherrytree-leaf.jpg,Cherry leaf,known_condition,1,5
+/kaggle/working/plantdoc_restore/PlantDoc-Dataset-5467f6012d78d1c446145d5f582da6096f852ae8/train/Apple leaf/shiny-red-apple-green-leaf-isolated-white-background-56202743.jpg,Apple leaf,known_condition,0,3
+/kaggle/working/plantdoc_restore/PlantDoc-Dataset-5467f6012d78d1c446145d5f582da6096f852ae8/train/Tomato leaf/curling-issues.jpg,Tomato leaf,known_condition,10,30
+/kaggle/working/plantdoc_restore/PlantDoc-Dataset-5467f6012d78d1c446145d5f582da6096f852ae8/train/Tomato Septoria leaf spot/bed-4-tomatoes-23jun13.jpg,Tomato Septoria leaf spot,known_condition,10,26
+/kaggle/working/plantdoc_restore/PlantDoc-Dataset-5467f6012d78d1c446145d5f582da6096f852ae8/train/Corn rust leaf/Figure%201%20common%20rust%20on%20corn.jpg,Corn rust leaf,known_condition,2,6
+/kaggle/working/plantdoc_restore/PlantDoc-Dataset-5467f6012d78d1c446145d5f582da6096f852ae8/train/Apple leaf/green-apple-leaf-white-background-33503979.jpg,Apple leaf,known_condition,0,3
+/kaggle/working/plantdoc_restore/PlantDoc-Dataset-5467f6012d78d1c446145d5f582da6096f852ae8/train/Bell_pepper leaf/Bell-pepper-leaves.jpg,Bell_pepper leaf,known_condition,6,16
+/kaggle/working/plantdoc_restore/PlantDoc-Dataset-5467f6012d78d1c446145d5f582da6096f852ae8/train/Apple Scab Leaf/apple_scab_early_jc_sm.jpg,Apple Scab Leaf,known_condition,0,0
+/kaggle/working/plantdoc_restore/PlantDoc-Dataset-5467f6012d78d1c446145d5f582da6096f852ae8/train/Strawberry leaf/strawberry-leaf-isolated-on-white-background-picture-id487562700?k=6&m=487562700&s=612x612&w=0&h=uJYH7WuQOtfgoSp4EKzGuRPXoejL470Pkh_zMoIJYEs=.jpg,Strawberry leaf,known_condition,9,21
+/kaggle/working/plantdoc_restore/PlantDoc-Dataset-5467f6012d78d1c446145d5f582da6096f852ae8/train/Bell_pepper leaf/white-pepper-plant-white-pepper-plant-piper-black-pepper-white-bell-pepper-plants-for-sale-pepper-plant-has-white-leaves.jpg,Bell_pepper leaf,known_condition,6,16
+/kaggle/working/plantdoc_restore/PlantDoc-Dataset-5467f6012d78d1c446145d5f582da6096f852ae8/train/Tomato Early blight leaf/tomato-early-blight-1.jpg,Tomato Early blight leaf,unknown_disease,10,-1
+/kaggle/working/plantdoc_restore/PlantDoc-Dataset-5467f6012d78d1c446145d5f582da6096f852ae8/train/Apple Scab Leaf/apple-scab-venturia-inaequalis-early-leaf-infection-and-mycelium-bxbd0k.jpg,Apple Scab Leaf,known_condition,0,0
+/kaggle/working/plantdoc_restore/PlantDoc-Dataset-5467f6012d78d1c446145d5f582da6096f852ae8/train/Cherry leaf/cherry-fertilizer.jpg,Cherry leaf,known_condition,1,5
+/kaggle/working/plantdoc_restore/PlantDoc-Dataset-5467f6012d78d1c446145d5f582da6096f852ae8/train/Apple leaf/stock-photo-green-apple-leaf-clipping-path-258728936.jpg,Apple leaf,known_condition,0,3
+/kaggle/working/plantdoc_restore/PlantDoc-Dataset-5467f6012d78d1c446145d5f582da6096f852ae8/train/Tomato mold leaf/100_4542.jpg,Tomato mold leaf,known_condition,10,25
+/kaggle/working/plantdoc_restore/PlantDoc-Dataset-5467f6012d78d1c446145d5f582da6096f852ae8/train/Tomato Septoria leaf spot/img_6564.jpg,Tomato Septoria leaf spot,known_condition,10,26
+/kaggle/working/plantdoc_restore/PlantDoc-Dataset-5467f6012d78d1c446145d5f582da6096f852ae8/train/grape leaf/iisland-grape-leaves.jpg,grape leaf,known_condition,3,11
+/kaggle/working/plantdoc_restore/PlantDoc-Dataset-5467f6012d78d1c446145d5f582da6096f852ae8/train/Squash Powdery mildew leaf/10_22-jul-11_f11.jpg,Squash Powdery mildew leaf,known_condition,8,19
+/kaggle/working/plantdoc_restore/PlantDoc-Dataset-5467f6012d78d1c446145d5f582da6096f852ae8/train/Tomato leaf/tomato-leaves-17427786.jpg,Tomato leaf,known_condition,10,30
+/kaggle/working/plantdoc_restore/PlantDoc-Dataset-5467f6012d78d1c446145d5f582da6096f852ae8/train/Strawberry leaf/IMG_1309.JPG.jpg,Strawberry leaf,known_condition,9,21
+/kaggle/working/plantdoc_restore/PlantDoc-Dataset-5467f6012d78d1c446145d5f582da6096f852ae8/train/Potato leaf early blight/fi000294.jpg,Potato leaf early blight,unknown_disease,7,-1
+/kaggle/working/plantdoc_restore/PlantDoc-Dataset-5467f6012d78d1c446145d5f582da6096f852ae8/train/Tomato leaf late blight/Late_Blight_2.jpg,Tomato leaf late blight,known_condition,10,24
+/kaggle/working/plantdoc_restore/PlantDoc-Dataset-5467f6012d78d1c446145d5f582da6096f852ae8/train/Squash Powdery mildew leaf/squash-with-mildew-2x.jpg,Squash Powdery mildew leaf,known_condition,8,19
+/kaggle/working/plantdoc_restore/PlantDoc-Dataset-5467f6012d78d1c446145d5f582da6096f852ae8/train/Tomato leaf yellow virus/tomato-yellow-closeup-4.jpg,Tomato leaf yellow virus,known_condition,10,29
+/kaggle/working/plantdoc_restore/PlantDoc-Dataset-5467f6012d78d1c446145d5f582da6096f852ae8/train/Tomato Early blight leaf/Early_Blight_of_Tomato1687.jpg,Tomato Early blight leaf,unknown_disease,10,-1
+/kaggle/working/plantdoc_restore/PlantDoc-Dataset-5467f6012d78d1c446145d5f582da6096f852ae8/train/grape leaf/grape-leaf-isolated-cut-out-on-white-background-picture-id172320164?s=612x612.jpg,grape leaf,known_condition,3,11
+/kaggle/working/plantdoc_restore/PlantDoc-Dataset-5467f6012d78d1c446145d5f582da6096f852ae8/train/Bell_pepper leaf/Seminis-Turnpike-Bell-Pepper-1024x756.jpg,Bell_pepper leaf,known_condition,6,16
+/kaggle/working/plantdoc_restore/PlantDoc-Dataset-5467f6012d78d1c446145d5f582da6096f852ae8/train/Peach leaf/product_Peach-leaf.jpg,Peach leaf,known_condition,5,14
+/kaggle/working/plantdoc_restore/PlantDoc-Dataset-5467f6012d78d1c446145d5f582da6096f852ae8/train/Apple leaf/depositphotos_45748597-stock-photo-ripe-apple-with-leaf.jpg,Apple leaf,known_condition,0,3
+/kaggle/working/plantdoc_restore/PlantDoc-Dataset-5467f6012d78d1c446145d5f582da6096f852ae8/train/Bell_pepper leaf/bb2581.jpg,Bell_pepper leaf,known_condition,6,16
+/kaggle/working/plantdoc_restore/PlantDoc-Dataset-5467f6012d78d1c446145d5f582da6096f852ae8/train/Tomato Early blight leaf/MPC105550.jpg.rendition.largest.ss.jpg,Tomato Early blight leaf,unknown_disease,10,-1
+/kaggle/working/plantdoc_restore/PlantDoc-Dataset-5467f6012d78d1c446145d5f582da6096f852ae8/train/Peach leaf/peach-leaves-isolated-white-background-43668179.jpg,Peach leaf,known_condition,5,14
+/kaggle/working/plantdoc_restore/PlantDoc-Dataset-5467f6012d78d1c446145d5f582da6096f852ae8/train/Tomato mold leaf/HighTunnel_TLM6.jpg,Tomato mold leaf,known_condition,10,25
+/kaggle/working/plantdoc_restore/PlantDoc-Dataset-5467f6012d78d1c446145d5f582da6096f852ae8/train/Apple rust leaf/20170524_195105-1k1eu8b.jpg,Apple rust leaf,known_condition,0,2
+/kaggle/working/plantdoc_restore/PlantDoc-Dataset-5467f6012d78d1c446145d5f582da6096f852ae8/train/Strawberry leaf/strawberry-leaf-24988739.jpg,Strawberry leaf,known_condition,9,21
+/kaggle/working/plantdoc_restore/PlantDoc-Dataset-5467f6012d78d1c446145d5f582da6096f852ae8/train/Tomato leaf mosaic virus/tomato-leaf-herbicide-damage.jpg,Tomato leaf mosaic virus,unknown_disease,10,-1
+/kaggle/working/plantdoc_restore/PlantDoc-Dataset-5467f6012d78d1c446145d5f582da6096f852ae8/train/Tomato Septoria leaf spot/tomatoseptorialeafspotjpg-788d20798a3c74e7.jpg,Tomato Septoria leaf spot,known_condition,10,26
+/kaggle/working/plantdoc_restore/PlantDoc-Dataset-5467f6012d78d1c446145d5f582da6096f852ae8/train/Potato leaf late blight/B2750121-Potato_late_blight-SPL.jpg,Potato leaf late blight,known_condition,7,17
+/kaggle/working/plantdoc_restore/PlantDoc-Dataset-5467f6012d78d1c446145d5f582da6096f852ae8/train/Potato leaf late blight/460_1600.jpg,Potato leaf late blight,known_condition,7,17
+/kaggle/working/plantdoc_restore/PlantDoc-Dataset-5467f6012d78d1c446145d5f582da6096f852ae8/train/Potato leaf early blight/pe-mi-lateblightleaf.jpg,Potato leaf early blight,unknown_disease,7,-1
+/kaggle/working/plantdoc_restore/PlantDoc-Dataset-5467f6012d78d1c446145d5f582da6096f852ae8/train/Tomato mold leaf/pm3.jpg,Tomato mold leaf,known_condition,10,25
+/kaggle/working/plantdoc_restore/PlantDoc-Dataset-5467f6012d78d1c446145d5f582da6096f852ae8/train/Tomato leaf yellow virus/TYLCV2.jpg,Tomato leaf yellow virus,known_condition,10,29
+/kaggle/working/plantdoc_restore/PlantDoc-Dataset-5467f6012d78d1c446145d5f582da6096f852ae8/train/Peach leaf/dsc06413.jpg,Peach leaf,known_condition,5,14
+/kaggle/working/plantdoc_restore/PlantDoc-Dataset-5467f6012d78d1c446145d5f582da6096f852ae8/train/Tomato leaf late blight/lb_leaf_lesions3x1200.jpg,Tomato leaf late blight,known_condition,10,24
+/kaggle/working/plantdoc_restore/PlantDoc-Dataset-5467f6012d78d1c446145d5f582da6096f852ae8/train/Bell_pepper leaf spot/pepper_phytophtera10x1200.jpg,Bell_pepper leaf spot,known_condition,6,15
+/kaggle/working/plantdoc_restore/PlantDoc-Dataset-5467f6012d78d1c446145d5f582da6096f852ae8/train/Apple Scab Leaf/apple-scab-disease-tree-fungus-906x391.jpg,Apple Scab Leaf,known_condition,0,0
+/kaggle/working/plantdoc_restore/PlantDoc-Dataset-5467f6012d78d1c446145d5f582da6096f852ae8/train/Squash Powdery mildew leaf/powderymildew-669x578.jpg,Squash Powdery mildew leaf,known_condition,8,19
+/kaggle/working/plantdoc_restore/PlantDoc-Dataset-5467f6012d78d1c446145d5f582da6096f852ae8/train/Peach leaf/peach-leaf.jpg,Peach leaf,known_condition,5,14
+/kaggle/working/plantdoc_restore/PlantDoc-Dataset-5467f6012d78d1c446145d5f582da6096f852ae8/train/Corn Gray leaf spot/IMG_0004.JPG?itok=tv_vWPMi.jpg,Corn Gray leaf spot,unknown_disease,2,-1
+/kaggle/working/plantdoc_restore/PlantDoc-Dataset-5467f6012d78d1c446145d5f582da6096f852ae8/train/Bell_pepper leaf spot/PepperPhytophLeaf3-2f94629.jpg,Bell_pepper leaf spot,known_condition,6,15
+/kaggle/working/plantdoc_restore/PlantDoc-Dataset-5467f6012d78d1c446145d5f582da6096f852ae8/train/grape leaf/dsc00849.jpg,grape leaf,known_condition,3,11
+/kaggle/working/plantdoc_restore/PlantDoc-Dataset-5467f6012d78d1c446145d5f582da6096f852ae8/train/Squash Powdery mildew leaf/curcurbit-powdery-mildew-erysiphe-or-sphaerotheca-on-cucumber-leaf-B5NP51.jpg,Squash Powdery mildew leaf,known_condition,8,19
+/kaggle/working/plantdoc_restore/PlantDoc-Dataset-5467f6012d78d1c446145d5f582da6096f852ae8/train/Tomato Septoria leaf spot/leafspot-5aba8283642dca003687f6fa.jpg,Tomato Septoria leaf spot,known_condition,10,26
+/kaggle/working/plantdoc_restore/PlantDoc-Dataset-5467f6012d78d1c446145d5f582da6096f852ae8/train/Potato leaf early blight/early-blight-courtesy-Melanson-MS-State-U-Ext-Bugwood.jpg,Potato leaf early blight,unknown_disease,7,-1
+/kaggle/working/plantdoc_restore/PlantDoc-Dataset-5467f6012d78d1c446145d5f582da6096f852ae8/train/Apple Scab Leaf/image0002.jpg,Apple Scab Leaf,known_condition,0,0
+/kaggle/working/plantdoc_restore/PlantDoc-Dataset-5467f6012d78d1c446145d5f582da6096f852ae8/train/Tomato mold leaf/B%29-Leafunsidecladosp-envez.jpg,Tomato mold leaf,known_condition,10,25
+/kaggle/working/plantdoc_restore/PlantDoc-Dataset-5467f6012d78d1c446145d5f582da6096f852ae8/train/Tomato leaf late blight/late_blight_tomato_leaf5x12001-650x305.jpg,Tomato leaf late blight,known_condition,10,24
+/kaggle/working/plantdoc_restore/PlantDoc-Dataset-5467f6012d78d1c446145d5f582da6096f852ae8/train/Tomato leaf/tomato-leaf-20728368.jpg,Tomato leaf,known_condition,10,30
+/kaggle/working/plantdoc_restore/PlantDoc-Dataset-5467f6012d78d1c446145d5f582da6096f852ae8/train/Tomato leaf/tomato-vine-ripe-leaves-isolated-against-white-34863029.jpg,Tomato leaf,known_condition,10,30
+/kaggle/working/plantdoc_restore/PlantDoc-Dataset-5467f6012d78d1c446145d5f582da6096f852ae8/train/Potato leaf early blight/alternaria%20%2824%29.JPG.jpg,Potato leaf early blight,unknown_disease,7,-1
+/kaggle/working/plantdoc_restore/PlantDoc-Dataset-5467f6012d78d1c446145d5f582da6096f852ae8/train/Apple Scab Leaf/early-symptoms-of-scab-venturia-inaequalis-on-apple-leaves-AW051N.jpg,Apple Scab Leaf,known_condition,0,0
+/kaggle/working/plantdoc_restore/PlantDoc-Dataset-5467f6012d78d1c446145d5f582da6096f852ae8/train/Squash Powdery mildew leaf/pmild1_600px.jpg,Squash Powdery mildew leaf,known_condition,8,19
+/kaggle/working/plantdoc_restore/PlantDoc-Dataset-5467f6012d78d1c446145d5f582da6096f852ae8/train/Potato leaf late blight/14321627273_58d893c3e2_b.jpg,Potato leaf late blight,known_condition,7,17
+/kaggle/working/plantdoc_restore/PlantDoc-Dataset-5467f6012d78d1c446145d5f582da6096f852ae8/train/Apple rust leaf/car1.jpg,Apple rust leaf,known_condition,0,2
+/kaggle/working/plantdoc_restore/PlantDoc-Dataset-5467f6012d78d1c446145d5f582da6096f852ae8/train/Apple Scab Leaf/apples-severely-affected-by-apple-scab-venturia-inaequalis-dgk11a.jpg,Apple Scab Leaf,known_condition,0,0
+/kaggle/working/plantdoc_restore/PlantDoc-Dataset-5467f6012d78d1c446145d5f582da6096f852ae8/train/Apple leaf/apple-tree-branch-green-leaves-fresh-isolated-white-background-33032922.jpg,Apple leaf,known_condition,0,3
+/kaggle/working/plantdoc_restore/PlantDoc-Dataset-5467f6012d78d1c446145d5f582da6096f852ae8/train/Tomato leaf late blight/5816170621_e1cce08736_z.jpg,Tomato leaf late blight,known_condition,10,24
+/kaggle/working/plantdoc_restore/PlantDoc-Dataset-5467f6012d78d1c446145d5f582da6096f852ae8/train/Tomato Septoria leaf spot/septoria5.jpg,Tomato Septoria leaf spot,known_condition,10,26
+/kaggle/working/plantdoc_restore/PlantDoc-Dataset-5467f6012d78d1c446145d5f582da6096f852ae8/train/Tomato leaf late blight/tomato_late-blight_04_zoom.jpg,Tomato leaf late blight,known_condition,10,24
+/kaggle/working/plantdoc_restore/PlantDoc-Dataset-5467f6012d78d1c446145d5f582da6096f852ae8/train/Squash Powdery mildew leaf/IMG_5937.jpg,Squash Powdery mildew leaf,known_condition,8,19
+/kaggle/working/plantdoc_restore/PlantDoc-Dataset-5467f6012d78d1c446145d5f582da6096f852ae8/train/Peach leaf/depositphotos_31403089-stock-photo-ripe-peach-with-leaf.jpg,Peach leaf,known_condition,5,14
+/kaggle/working/plantdoc_restore/PlantDoc-Dataset-5467f6012d78d1c446145d5f582da6096f852ae8/train/Peach leaf/3940-960x960.jpg,Peach leaf,known_condition,5,14
+/kaggle/working/plantdoc_restore/PlantDoc-Dataset-5467f6012d78d1c446145d5f582da6096f852ae8/train/Squash Powdery mildew leaf/powdery-mildew-pea-leaf.jpg,Squash Powdery mildew leaf,known_condition,8,19
+/kaggle/working/plantdoc_restore/PlantDoc-Dataset-5467f6012d78d1c446145d5f582da6096f852ae8/train/Peach leaf/stock-photo-peach-leaf-isolated-on-white-background-254975221.jpg,Peach leaf,known_condition,5,14
+/kaggle/working/plantdoc_restore/PlantDoc-Dataset-5467f6012d78d1c446145d5f582da6096f852ae8/train/Peach leaf/peach-leaf-isolated-white-background-42295151.jpg,Peach leaf,known_condition,5,14
+/kaggle/working/plantdoc_restore/PlantDoc-Dataset-5467f6012d78d1c446145d5f582da6096f852ae8/train/Potato leaf early blight/fac66s01h.jpg,Potato leaf early blight,unknown_disease,7,-1
+/kaggle/working/plantdoc_restore/PlantDoc-Dataset-5467f6012d78d1c446145d5f582da6096f852ae8/train/Tomato mold leaf/tomato-leaf-mold-infection-on-a-leaf-top-and-underside-picture-id81781575?s=612x612.jpg,Tomato mold leaf,known_condition,10,25
+/kaggle/working/plantdoc_restore/PlantDoc-Dataset-5467f6012d78d1c446145d5f582da6096f852ae8/train/Potato leaf early blight/0042241.jpg,Potato leaf early blight,unknown_disease,7,-1
+/kaggle/working/plantdoc_restore/PlantDoc-Dataset-5467f6012d78d1c446145d5f582da6096f852ae8/train/Apple Scab Leaf/DSCF1248-1gz1wpc.jpg,Apple Scab Leaf,known_condition,0,0
+/kaggle/working/plantdoc_restore/PlantDoc-Dataset-5467f6012d78d1c446145d5f582da6096f852ae8/train/Tomato mold leaf/tomato-leaf-mold-2.jpg,Tomato mold leaf,known_condition,10,25
+/kaggle/working/plantdoc_restore/PlantDoc-Dataset-5467f6012d78d1c446145d5f582da6096f852ae8/train/Apple leaf/depositphotos_6657863-stock-photo-single-red-apple-with-leaf.jpg,Apple leaf,known_condition,0,3
+/kaggle/working/plantdoc_restore/PlantDoc-Dataset-5467f6012d78d1c446145d5f582da6096f852ae8/train/Apple rust leaf/20130610_110525.jpg,Apple rust leaf,known_condition,0,2
+/kaggle/working/plantdoc_restore/PlantDoc-Dataset-5467f6012d78d1c446145d5f582da6096f852ae8/train/Bell_pepper leaf spot/image_1500x1500%253E.jpeg?1472603885.jpg,Bell_pepper leaf spot,known_condition,6,15
+/kaggle/working/plantdoc_restore/PlantDoc-Dataset-5467f6012d78d1c446145d5f582da6096f852ae8/train/Tomato Early blight leaf/dscn3168.jpg,Tomato Early blight leaf,unknown_disease,10,-1
+/kaggle/working/plantdoc_restore/PlantDoc-Dataset-5467f6012d78d1c446145d5f582da6096f852ae8/train/Peach leaf/stock-photo-peach-with-leaf-isolated-on-white-with-clipping-path-494602609.jpg,Peach leaf,known_condition,5,14
+/kaggle/working/plantdoc_restore/PlantDoc-Dataset-5467f6012d78d1c446145d5f582da6096f852ae8/train/Strawberry leaf/creeping-cinquefoil-potentilla-reptans-4.jpg,Strawberry leaf,known_condition,9,21
+/kaggle/working/plantdoc_restore/PlantDoc-Dataset-5467f6012d78d1c446145d5f582da6096f852ae8/train/Bell_pepper leaf spot/Habanero1.jpg,Bell_pepper leaf spot,known_condition,6,15
+/kaggle/working/plantdoc_restore/PlantDoc-Dataset-5467f6012d78d1c446145d5f582da6096f852ae8/train/Tomato Septoria leaf spot/sls1.jpg,Tomato Septoria leaf spot,known_condition,10,26
+/kaggle/working/plantdoc_restore/PlantDoc-Dataset-5467f6012d78d1c446145d5f582da6096f852ae8/train/Apple leaf/Malus+sylvestris+-+Crab+Apple+04.jpg,Apple leaf,known_condition,0,3
+/kaggle/working/plantdoc_restore/PlantDoc-Dataset-5467f6012d78d1c446145d5f582da6096f852ae8/train/Tomato leaf late blight/Tomato%20late%20blight%20lesion%20closeup%2013F.JPG.jpg,Tomato leaf late blight,known_condition,10,24
+/kaggle/working/plantdoc_restore/PlantDoc-Dataset-5467f6012d78d1c446145d5f582da6096f852ae8/train/Tomato Septoria leaf spot/septoria-leaf-spot-tomatoes1x2400-17g2jzo.jpg,Tomato Septoria leaf spot,known_condition,10,26
+/kaggle/working/plantdoc_restore/PlantDoc-Dataset-5467f6012d78d1c446145d5f582da6096f852ae8/train/Apple leaf/grow-an-apple-tree-from-seed-in-singapore-img5.jpg,Apple leaf,known_condition,0,3
+/kaggle/working/plantdoc_restore/PlantDoc-Dataset-5467f6012d78d1c446145d5f582da6096f852ae8/train/Tomato Septoria leaf spot/bd0b83af4c5e4b739ccc6c36fa66f141.jpg,Tomato Septoria leaf spot,known_condition,10,26
+/kaggle/working/plantdoc_restore/PlantDoc-Dataset-5467f6012d78d1c446145d5f582da6096f852ae8/train/Tomato leaf bacterial spot/Figure-1-6.jpg,Tomato leaf bacterial spot,known_condition,10,22
+/kaggle/working/plantdoc_restore/PlantDoc-Dataset-5467f6012d78d1c446145d5f582da6096f852ae8/train/Bell_pepper leaf/ac9201ad84e0987e6fdd2589258d72fd.jpg,Bell_pepper leaf,known_condition,6,16
+/kaggle/working/plantdoc_restore/PlantDoc-Dataset-5467f6012d78d1c446145d5f582da6096f852ae8/train/Tomato mold leaf/Fig.%2015_opta.jpg,Tomato mold leaf,known_condition,10,25
+/kaggle/working/plantdoc_restore/PlantDoc-Dataset-5467f6012d78d1c446145d5f582da6096f852ae8/train/Tomato leaf bacterial spot/a3fb24f84fe70e5d37352d13106531d6.jpg,Tomato leaf bacterial spot,known_condition,10,22
+/kaggle/working/plantdoc_restore/PlantDoc-Dataset-5467f6012d78d1c446145d5f582da6096f852ae8/train/Tomato mold leaf/leafmoldtomato2.jpg,Tomato mold leaf,known_condition,10,25
+/kaggle/working/plantdoc_restore/PlantDoc-Dataset-5467f6012d78d1c446145d5f582da6096f852ae8/train/Tomato leaf late blight/a7710b5901ba1f8e9759ef7576cd9f09.jpg,Tomato leaf late blight,known_condition,10,24
+/kaggle/working/plantdoc_restore/PlantDoc-Dataset-5467f6012d78d1c446145d5f582da6096f852ae8/train/Potato leaf late blight/LB_potato_leaf_topside.jpg,Potato leaf late blight,known_condition,7,17
+/kaggle/working/plantdoc_restore/PlantDoc-Dataset-5467f6012d78d1c446145d5f582da6096f852ae8/train/Squash Powdery mildew leaf/100_08631.jpg,Squash Powdery mildew leaf,known_condition,8,19
+/kaggle/working/plantdoc_restore/PlantDoc-Dataset-5467f6012d78d1c446145d5f582da6096f852ae8/train/grape leaf black rot/DSCN1228.jpg,grape leaf black rot,known_condition,3,9
+/kaggle/working/plantdoc_restore/PlantDoc-Dataset-5467f6012d78d1c446145d5f582da6096f852ae8/train/Tomato Septoria leaf spot/6336392950972416.jpeg.jpg,Tomato Septoria leaf spot,known_condition,10,26
+/kaggle/working/plantdoc_restore/PlantDoc-Dataset-5467f6012d78d1c446145d5f582da6096f852ae8/train/Tomato leaf mosaic virus/dahliaviralsymptoms2lowresjpg.jpg,Tomato leaf mosaic virus,unknown_disease,10,-1
+/kaggle/working/plantdoc_restore/PlantDoc-Dataset-5467f6012d78d1c446145d5f582da6096f852ae8/train/Tomato leaf yellow virus/virus2.jpg,Tomato leaf yellow virus,known_condition,10,29
+/kaggle/working/plantdoc_restore/PlantDoc-Dataset-5467f6012d78d1c446145d5f582da6096f852ae8/train/Tomato leaf late blight/118A_Tom_Late.jpg,Tomato leaf late blight,known_condition,10,24
+/kaggle/working/plantdoc_restore/PlantDoc-Dataset-5467f6012d78d1c446145d5f582da6096f852ae8/train/Tomato leaf yellow virus/tylcv.jpg,Tomato leaf yellow virus,known_condition,10,29
+/kaggle/working/plantdoc_restore/PlantDoc-Dataset-5467f6012d78d1c446145d5f582da6096f852ae8/train/Potato leaf early blight/IMG_0022.jpg,Potato leaf early blight,unknown_disease,7,-1
+/kaggle/working/plantdoc_restore/PlantDoc-Dataset-5467f6012d78d1c446145d5f582da6096f852ae8/train/Bell_pepper leaf/DSCN3768.JPG.jpg,Bell_pepper leaf,known_condition,6,16
+/kaggle/working/plantdoc_restore/PlantDoc-Dataset-5467f6012d78d1c446145d5f582da6096f852ae8/train/Tomato leaf bacterial spot/250?cb=20100819110637.jpg,Tomato leaf bacterial spot,known_condition,10,22
+/kaggle/working/plantdoc_restore/PlantDoc-Dataset-5467f6012d78d1c446145d5f582da6096f852ae8/train/Potato leaf late blight/Late_blight_on_potato_leaf.jpg,Potato leaf late blight,known_condition,7,17
+/kaggle/working/plantdoc_restore/PlantDoc-Dataset-5467f6012d78d1c446145d5f582da6096f852ae8/train/Tomato leaf late blight/tomato_late-blight_03_zoom.jpg,Tomato leaf late blight,known_condition,10,24
+/kaggle/working/plantdoc_restore/PlantDoc-Dataset-5467f6012d78d1c446145d5f582da6096f852ae8/train/Corn Gray leaf spot/GrayLeafSpot_Chilvers.jpg,Corn Gray leaf spot,unknown_disease,2,-1
+/kaggle/working/plantdoc_restore/PlantDoc-Dataset-5467f6012d78d1c446145d5f582da6096f852ae8/train/Apple leaf/green-apple-leaf-slice-isolated-white-ripe-background-clipping-path-42352971.jpg,Apple leaf,known_condition,0,3
+/kaggle/working/plantdoc_restore/PlantDoc-Dataset-5467f6012d78d1c446145d5f582da6096f852ae8/train/Tomato leaf yellow virus/IMG_2687.JPG.jpg,Tomato leaf yellow virus,known_condition,10,29
+/kaggle/working/plantdoc_restore/PlantDoc-Dataset-5467f6012d78d1c446145d5f582da6096f852ae8/train/Corn rust leaf/corn_rust.jpg,Corn rust leaf,known_condition,2,6
+/kaggle/working/plantdoc_restore/PlantDoc-Dataset-5467f6012d78d1c446145d5f582da6096f852ae8/train/Strawberry leaf/img_0034.jpg,Strawberry leaf,known_condition,9,21
+/kaggle/working/plantdoc_restore/PlantDoc-Dataset-5467f6012d78d1c446145d5f582da6096f852ae8/train/grape leaf black rot/fungus_rust.jpg,grape leaf black rot,known_condition,3,9
+/kaggle/working/plantdoc_restore/PlantDoc-Dataset-5467f6012d78d1c446145d5f582da6096f852ae8/train/Squash Powdery mildew leaf/DSC_0183.JPG.jpg,Squash Powdery mildew leaf,known_condition,8,19
+/kaggle/working/plantdoc_restore/PlantDoc-Dataset-5467f6012d78d1c446145d5f582da6096f852ae8/train/Tomato Septoria leaf spot/6242739939180544.jpeg.jpg,Tomato Septoria leaf spot,known_condition,10,26
+/kaggle/working/plantdoc_restore/PlantDoc-Dataset-5467f6012d78d1c446145d5f582da6096f852ae8/train/Tomato Septoria leaf spot/tomato-septoria-5-500x384.jpg,Tomato Septoria leaf spot,known_condition,10,26
+/kaggle/working/plantdoc_restore/PlantDoc-Dataset-5467f6012d78d1c446145d5f582da6096f852ae8/train/Apple Scab Leaf/appletree%20leaf.jpg,Apple Scab Leaf,known_condition,0,0
+/kaggle/working/plantdoc_restore/PlantDoc-Dataset-5467f6012d78d1c446145d5f582da6096f852ae8/train/Tomato leaf yellow virus/r_tomato.jpg,Tomato leaf yellow virus,known_condition,10,29
+/kaggle/working/plantdoc_restore/PlantDoc-Dataset-5467f6012d78d1c446145d5f582da6096f852ae8/train/Squash Powdery mildew leaf/powderymildewcucurb-jallen.jpg,Squash Powdery mildew leaf,known_condition,8,19
+/kaggle/working/plantdoc_restore/PlantDoc-Dataset-5467f6012d78d1c446145d5f582da6096f852ae8/train/grape leaf/muscadine-leaves-762506.JPG.jpg,grape leaf,known_condition,3,11
+/kaggle/working/plantdoc_restore/PlantDoc-Dataset-5467f6012d78d1c446145d5f582da6096f852ae8/train/Apple rust leaf/20130802_111648.jpg,Apple rust leaf,known_condition,0,2
+/kaggle/working/plantdoc_restore/PlantDoc-Dataset-5467f6012d78d1c446145d5f582da6096f852ae8/train/Bell_pepper leaf spot/534a.jpg,Bell_pepper leaf spot,known_condition,6,15
+/kaggle/working/plantdoc_restore/PlantDoc-Dataset-5467f6012d78d1c446145d5f582da6096f852ae8/train/Tomato leaf mosaic virus/tomato_virus_01_zoom.jpg,Tomato leaf mosaic virus,unknown_disease,10,-1
+/kaggle/working/plantdoc_restore/PlantDoc-Dataset-5467f6012d78d1c446145d5f582da6096f852ae8/train/Bell_pepper leaf spot/pepper_V5a.jpg,Bell_pepper leaf spot,known_condition,6,15
+/kaggle/working/plantdoc_restore/PlantDoc-Dataset-5467f6012d78d1c446145d5f582da6096f852ae8/train/Corn rust leaf/Corn-southern-rust-C-Schleicher-7-31-F1.jpg,Corn rust leaf,known_condition,2,6
+/kaggle/working/plantdoc_restore/PlantDoc-Dataset-5467f6012d78d1c446145d5f582da6096f852ae8/train/Tomato Early blight leaf/spotonleaf1.jpg,Tomato Early blight leaf,unknown_disease,10,-1
+/kaggle/working/plantdoc_restore/PlantDoc-Dataset-5467f6012d78d1c446145d5f582da6096f852ae8/train/grape leaf black rot/image66.jpg,grape leaf black rot,known_condition,3,9
+/kaggle/working/plantdoc_restore/PlantDoc-Dataset-5467f6012d78d1c446145d5f582da6096f852ae8/train/Tomato Septoria leaf spot/IMG_4452_1500x1500%253E.JPG?1407883119.jpg,Tomato Septoria leaf spot,known_condition,10,26
+/kaggle/working/plantdoc_restore/PlantDoc-Dataset-5467f6012d78d1c446145d5f582da6096f852ae8/train/Cherry leaf/1348156007-85504600.jpg,Cherry leaf,known_condition,1,5
+/kaggle/working/plantdoc_restore/PlantDoc-Dataset-5467f6012d78d1c446145d5f582da6096f852ae8/train/Tomato leaf bacterial spot/tomato-plant-diseases-identification-leaf-spot-tomato-disease-tomato-plant-fungus-identification.jpg,Tomato leaf bacterial spot,known_condition,10,22
+/kaggle/working/plantdoc_restore/PlantDoc-Dataset-5467f6012d78d1c446145d5f582da6096f852ae8/train/grape leaf black rot/Black_Rot_of_Grapes1157.jpg,grape leaf black rot,known_condition,3,9
+/kaggle/working/plantdoc_restore/PlantDoc-Dataset-5467f6012d78d1c446145d5f582da6096f852ae8/train/Apple rust leaf/cedar-apple-rust_fig-1.jpg,Apple rust leaf,known_condition,0,2
+/kaggle/working/plantdoc_restore/PlantDoc-Dataset-5467f6012d78d1c446145d5f582da6096f852ae8/train/Potato leaf late blight/late-blight-on-potato-leaf-550.jpg,Potato leaf late blight,known_condition,7,17
+/kaggle/working/plantdoc_restore/PlantDoc-Dataset-5467f6012d78d1c446145d5f582da6096f852ae8/train/Tomato Septoria leaf spot/tomato-leaf-spot-septoria-lycopersici-on-a-tomato-leaflet-acg9j5.jpg,Tomato Septoria leaf spot,known_condition,10,26
+/kaggle/working/plantdoc_restore/PlantDoc-Dataset-5467f6012d78d1c446145d5f582da6096f852ae8/train/Potato leaf late blight/potato-late-blight-symptom-on-leaves-PGB5H9.jpg,Potato leaf late blight,known_condition,7,17
+/kaggle/working/plantdoc_restore/PlantDoc-Dataset-5467f6012d78d1c446145d5f582da6096f852ae8/train/Tomato leaf mosaic virus/Tomato%2Bmosaic%2Bvirus.jpg,Tomato leaf mosaic virus,unknown_disease,10,-1
+/kaggle/working/plantdoc_restore/PlantDoc-Dataset-5467f6012d78d1c446145d5f582da6096f852ae8/train/Corn Gray leaf spot/gray-leafspt-09-227x300.jpg,Corn Gray leaf spot,unknown_disease,2,-1
+/kaggle/working/plantdoc_restore/PlantDoc-Dataset-5467f6012d78d1c446145d5f582da6096f852ae8/train/Strawberry leaf/depositphotos_1090254-Strawberry-leaves.jpg,Strawberry leaf,known_condition,9,21
+/kaggle/working/plantdoc_restore/PlantDoc-Dataset-5467f6012d78d1c446145d5f582da6096f852ae8/train/Squash Powdery mildew leaf/_1030395.JPG.jpg,Squash Powdery mildew leaf,known_condition,8,19
+/kaggle/working/plantdoc_restore/PlantDoc-Dataset-5467f6012d78d1c446145d5f582da6096f852ae8/train/Tomato Septoria leaf spot/septoria_tom_seedlings5x1200.jpg,Tomato Septoria leaf spot,known_condition,10,26
+/kaggle/working/plantdoc_restore/PlantDoc-Dataset-5467f6012d78d1c446145d5f582da6096f852ae8/train/Tomato leaf yellow virus/tomato-plant-virus-tomato-yellow-leaf-curl-virus-tomato-plant-disease-mosaic-virus.jpg,Tomato leaf yellow virus,known_condition,10,29
+/kaggle/working/plantdoc_restore/PlantDoc-Dataset-5467f6012d78d1c446145d5f582da6096f852ae8/train/Squash Powdery mildew leaf/garden-stuff-143.jpg,Squash Powdery mildew leaf,known_condition,8,19
+/kaggle/working/plantdoc_restore/PlantDoc-Dataset-5467f6012d78d1c446145d5f582da6096f852ae8/train/Strawberry leaf/IMG_4056.JPG.jpg,Strawberry leaf,known_condition,9,21
+/kaggle/working/plantdoc_restore/PlantDoc-Dataset-5467f6012d78d1c446145d5f582da6096f852ae8/train/Strawberry leaf/stock-photo-fresh-green-strawberry-leaf-isolated-on-white-background-strawberry-leaf-with-clipping-path-630981155.jpg,Strawberry leaf,known_condition,9,21
+/kaggle/working/plantdoc_restore/PlantDoc-Dataset-5467f6012d78d1c446145d5f582da6096f852ae8/train/grape leaf/vine-leaves-10824119.jpg,grape leaf,known_condition,3,11
+/kaggle/working/plantdoc_restore/PlantDoc-Dataset-5467f6012d78d1c446145d5f582da6096f852ae8/train/Corn rust leaf/plant-rust-southern-rust-on-corn-leaf-plant-diseases-rust-of-wheat.jpg,Corn rust leaf,known_condition,2,6
+/kaggle/working/plantdoc_restore/PlantDoc-Dataset-5467f6012d78d1c446145d5f582da6096f852ae8/train/Tomato Early blight leaf/early-blight-closeup-sm.jpg,Tomato Early blight leaf,unknown_disease,10,-1
+/kaggle/working/plantdoc_restore/PlantDoc-Dataset-5467f6012d78d1c446145d5f582da6096f852ae8/train/Tomato leaf late blight/2017-08-27%2B-%2BLate%2BBlight%2Bon%2BGypsy%2B1.jpg,Tomato leaf late blight,known_condition,10,24
+/kaggle/working/plantdoc_restore/PlantDoc-Dataset-5467f6012d78d1c446145d5f582da6096f852ae8/train/Squash Powdery mildew leaf/mold_web12.16.14.jpg,Squash Powdery mildew leaf,known_condition,8,19
+/kaggle/working/plantdoc_restore/PlantDoc-Dataset-5467f6012d78d1c446145d5f582da6096f852ae8/train/Tomato leaf bacterial spot/38849847120_7ae02bd6c3_b.jpg,Tomato leaf bacterial spot,known_condition,10,22
+/kaggle/working/plantdoc_restore/PlantDoc-Dataset-5467f6012d78d1c446145d5f582da6096f852ae8/train/Tomato Early blight leaf/early-tomato-blight.jpg,Tomato Early blight leaf,unknown_disease,10,-1
+/kaggle/working/plantdoc_restore/PlantDoc-Dataset-5467f6012d78d1c446145d5f582da6096f852ae8/train/Corn rust leaf/Corn-southern-rust-early-F1a-8-7-15.jpg,Corn rust leaf,known_condition,2,6
+/kaggle/working/plantdoc_restore/PlantDoc-Dataset-5467f6012d78d1c446145d5f582da6096f852ae8/train/grape leaf/0g.jpg,grape leaf,known_condition,3,11
+/kaggle/working/plantdoc_restore/PlantDoc-Dataset-5467f6012d78d1c446145d5f582da6096f852ae8/train/Tomato leaf late blight/dsc_8140cs.jpg,Tomato leaf late blight,known_condition,10,24
+/kaggle/working/plantdoc_restore/PlantDoc-Dataset-5467f6012d78d1c446145d5f582da6096f852ae8/train/Apple Scab Leaf/venturia.jpg,Apple Scab Leaf,known_condition,0,0
+/kaggle/working/plantdoc_restore/PlantDoc-Dataset-5467f6012d78d1c446145d5f582da6096f852ae8/train/Bell_pepper leaf spot/Septoria-leaf-spot.jpg,Bell_pepper leaf spot,known_condition,6,15
+/kaggle/working/plantdoc_restore/PlantDoc-Dataset-5467f6012d78d1c446145d5f582da6096f852ae8/train/Apple Scab Leaf/6A642AA3-1DB1-4413-B0B6-7FBB68A5904A_original.jpeg?1528657579.jpg,Apple Scab Leaf,known_condition,0,0
+/kaggle/working/plantdoc_restore/PlantDoc-Dataset-5467f6012d78d1c446145d5f582da6096f852ae8/train/Apple rust leaf/CAR4.jpg,Apple rust leaf,known_condition,0,2
+/kaggle/working/plantdoc_restore/PlantDoc-Dataset-5467f6012d78d1c446145d5f582da6096f852ae8/train/Apple leaf/depositphotos_30057617-Green-leaf-of-apple-tree.jpg,Apple leaf,known_condition,0,3
+/kaggle/working/plantdoc_restore/PlantDoc-Dataset-5467f6012d78d1c446145d5f582da6096f852ae8/train/Squash Powdery mildew leaf/squash-plant-identification-squash-powdery-mildew-garden-squash-varieties-pictures.jpg,Squash Powdery mildew leaf,known_condition,8,19
+/kaggle/working/plantdoc_restore/PlantDoc-Dataset-5467f6012d78d1c446145d5f582da6096f852ae8/train/Tomato leaf late blight/symptoms_of_late_blight_0.jpg,Tomato leaf late blight,known_condition,10,24
+/kaggle/working/plantdoc_restore/PlantDoc-Dataset-5467f6012d78d1c446145d5f582da6096f852ae8/train/Tomato leaf bacterial spot/pddl-highlights-fig-1-bact-spot.jpg,Tomato leaf bacterial spot,known_condition,10,22
+/kaggle/working/plantdoc_restore/PlantDoc-Dataset-5467f6012d78d1c446145d5f582da6096f852ae8/train/Potato leaf early blight/2643371-version%3D1.0%26t%3D1260361493000.jpg,Potato leaf early blight,unknown_disease,7,-1
+/kaggle/working/plantdoc_restore/PlantDoc-Dataset-5467f6012d78d1c446145d5f582da6096f852ae8/train/Tomato Septoria leaf spot/septoria+leaf+spota.jpg,Tomato Septoria leaf spot,known_condition,10,26
+/kaggle/working/plantdoc_restore/PlantDoc-Dataset-5467f6012d78d1c446145d5f582da6096f852ae8/train/Potato leaf early blight/1421_0.jpeg?itok=FMtmgePj.jpg,Potato leaf early blight,unknown_disease,7,-1
+/kaggle/working/plantdoc_restore/PlantDoc-Dataset-5467f6012d78d1c446145d5f582da6096f852ae8/train/Apple rust leaf/apple-leaf-rust-and-cedar-apple-roestella-pirata-report-of-the-of-picture-id629456105?s=612x612.jpg,Apple rust leaf,known_condition,0,2
+/kaggle/working/plantdoc_restore/PlantDoc-Dataset-5467f6012d78d1c446145d5f582da6096f852ae8/train/Potato leaf late blight/cropped-symptom_potato_late_blight.jpg,Potato leaf late blight,known_condition,7,17
+/kaggle/working/plantdoc_restore/PlantDoc-Dataset-5467f6012d78d1c446145d5f582da6096f852ae8/train/Tomato leaf/2015-09-17-01.jpg,Tomato leaf,known_condition,10,30
+/kaggle/working/plantdoc_restore/PlantDoc-Dataset-5467f6012d78d1c446145d5f582da6096f852ae8/train/Peach leaf/peach-leaf-isolated-white-background-39426456.jpg,Peach leaf,known_condition,5,14
+/kaggle/working/plantdoc_restore/PlantDoc-Dataset-5467f6012d78d1c446145d5f582da6096f852ae8/train/Corn Gray leaf spot/Corn-gray-leaf-spot-8-15-F1-660.jpg,Corn Gray leaf spot,unknown_disease,2,-1
+/kaggle/working/plantdoc_restore/PlantDoc-Dataset-5467f6012d78d1c446145d5f582da6096f852ae8/train/grape leaf black rot/8-21-Anthracnose-shotholing-ANNEMIEK.jpg,grape leaf black rot,known_condition,3,9
+/kaggle/working/plantdoc_restore/PlantDoc-Dataset-5467f6012d78d1c446145d5f582da6096f852ae8/train/Potato leaf early blight/potato-blight-phytophthora-infestans-showing-infected-leaf-top-surface-bmmrtd.jpg,Potato leaf early blight,unknown_disease,7,-1
+/kaggle/working/plantdoc_restore/PlantDoc-Dataset-5467f6012d78d1c446145d5f582da6096f852ae8/train/Potato leaf late blight/4442_1600.jpg,Potato leaf late blight,known_condition,7,17
+/kaggle/working/plantdoc_restore/PlantDoc-Dataset-5467f6012d78d1c446145d5f582da6096f852ae8/train/Corn rust leaf/IMG_1762.jpg,Corn rust leaf,known_condition,2,6
+/kaggle/working/plantdoc_restore/PlantDoc-Dataset-5467f6012d78d1c446145d5f582da6096f852ae8/train/Potato leaf early blight/potato_early-blight_01_zoom.jpg,Potato leaf early blight,unknown_disease,7,-1
+/kaggle/working/plantdoc_restore/PlantDoc-Dataset-5467f6012d78d1c446145d5f582da6096f852ae8/train/Apple Scab Leaf/scab-apple-leaf.jpg,Apple Scab Leaf,known_condition,0,0
+/kaggle/working/plantdoc_restore/PlantDoc-Dataset-5467f6012d78d1c446145d5f582da6096f852ae8/train/Tomato leaf bacterial spot/BacterialSpot07.jpg,Tomato leaf bacterial spot,known_condition,10,22
+/kaggle/working/plantdoc_restore/PlantDoc-Dataset-5467f6012d78d1c446145d5f582da6096f852ae8/train/Apple Scab Leaf/img_6415.jpg,Apple Scab Leaf,known_condition,0,0
+/kaggle/working/plantdoc_restore/PlantDoc-Dataset-5467f6012d78d1c446145d5f582da6096f852ae8/train/Tomato leaf yellow virus/DSC02007.JPG.jpg,Tomato leaf yellow virus,known_condition,10,29
+/kaggle/working/plantdoc_restore/PlantDoc-Dataset-5467f6012d78d1c446145d5f582da6096f852ae8/train/Tomato leaf/stock-photo-tomato-leaves-close-up-macro-shot-isolated-on-white-background-78796204.jpg,Tomato leaf,known_condition,10,30
+/kaggle/working/plantdoc_restore/PlantDoc-Dataset-5467f6012d78d1c446145d5f582da6096f852ae8/train/Tomato leaf mosaic virus/tomato-mosaic-virus-F0BA26.jpg,Tomato leaf mosaic virus,unknown_disease,10,-1
+/kaggle/working/plantdoc_restore/PlantDoc-Dataset-5467f6012d78d1c446145d5f582da6096f852ae8/train/Potato leaf early blight/45035_1.jpg,Potato leaf early blight,unknown_disease,7,-1
+/kaggle/working/plantdoc_restore/PlantDoc-Dataset-5467f6012d78d1c446145d5f582da6096f852ae8/train/Tomato Septoria leaf spot/6078710516023296-600x272.jpeg.jpg,Tomato Septoria leaf spot,known_condition,10,26
+/kaggle/working/plantdoc_restore/PlantDoc-Dataset-5467f6012d78d1c446145d5f582da6096f852ae8/train/Strawberry leaf/stock-photo-strawberry-leaves-collection-isolated-on-white-159165548.jpg,Strawberry leaf,known_condition,9,21
+/kaggle/working/plantdoc_restore/PlantDoc-Dataset-5467f6012d78d1c446145d5f582da6096f852ae8/train/Corn rust leaf/Southern-Corn-Rust.ashx?w=770.jpg,Corn rust leaf,known_condition,2,6
+/kaggle/working/plantdoc_restore/PlantDoc-Dataset-5467f6012d78d1c446145d5f582da6096f852ae8/train/Tomato Septoria leaf spot/Tomato+leaf+spot2.jpg,Tomato Septoria leaf spot,known_condition,10,26
+/kaggle/working/plantdoc_restore/PlantDoc-Dataset-5467f6012d78d1c446145d5f582da6096f852ae8/train/Corn rust leaf/common-rust-in-field-300x200.jpg,Corn rust leaf,known_condition,2,6
+/kaggle/working/plantdoc_restore/PlantDoc-Dataset-5467f6012d78d1c446145d5f582da6096f852ae8/train/Tomato leaf/tomato-leaf-26180166.jpg,Tomato leaf,known_condition,10,30
+/kaggle/working/plantdoc_restore/PlantDoc-Dataset-5467f6012d78d1c446145d5f582da6096f852ae8/train/Tomato leaf mosaic virus/image024.jpg,Tomato leaf mosaic virus,unknown_disease,10,-1
+/kaggle/working/plantdoc_restore/PlantDoc-Dataset-5467f6012d78d1c446145d5f582da6096f852ae8/train/Corn rust leaf/Southern%20corn%20rust.ashx?w=600.jpg,Corn rust leaf,known_condition,2,6
+/kaggle/working/plantdoc_restore/PlantDoc-Dataset-5467f6012d78d1c446145d5f582da6096f852ae8/train/Tomato mold leaf/tomato_leaf-mold_02_zoom.jpg,Tomato mold leaf,known_condition,10,25
+/kaggle/working/plantdoc_restore/PlantDoc-Dataset-5467f6012d78d1c446145d5f582da6096f852ae8/train/Tomato leaf bacterial spot/droppedImage_3.jpg,Tomato leaf bacterial spot,known_condition,10,22
+/kaggle/working/plantdoc_restore/PlantDoc-Dataset-5467f6012d78d1c446145d5f582da6096f852ae8/train/Corn Gray leaf spot/corn-gray-leaf-spot-backlit-2.jpg,Corn Gray leaf spot,unknown_disease,2,-1
+/kaggle/working/plantdoc_restore/PlantDoc-Dataset-5467f6012d78d1c446145d5f582da6096f852ae8/train/Potato leaf early blight/potato-early-blight-alternaria-alternata-lesions-on-potato-leaf-XDF64E.jpg,Potato leaf early blight,unknown_disease,7,-1
+/kaggle/working/plantdoc_restore/PlantDoc-Dataset-5467f6012d78d1c446145d5f582da6096f852ae8/train/Tomato leaf late blight/late_blight_tomato_leaf1x1200.jpg,Tomato leaf late blight,known_condition,10,24
+/kaggle/working/plantdoc_restore/PlantDoc-Dataset-5467f6012d78d1c446145d5f582da6096f852ae8/train/Apple leaf/stock-photo-apple-leaves-isolated-on-white-background-295979933.jpg,Apple leaf,known_condition,0,3
+/kaggle/working/plantdoc_restore/PlantDoc-Dataset-5467f6012d78d1c446145d5f582da6096f852ae8/train/Tomato Septoria leaf spot/septoria-tomato-leaf.jpg,Tomato Septoria leaf spot,known_condition,10,26
+/kaggle/working/plantdoc_restore/PlantDoc-Dataset-5467f6012d78d1c446145d5f582da6096f852ae8/train/grape leaf/stock-photo-grapes-leaf-isolated-on-white-background-108448556.jpg,grape leaf,known_condition,3,11
+/kaggle/working/plantdoc_restore/PlantDoc-Dataset-5467f6012d78d1c446145d5f582da6096f852ae8/train/Tomato leaf yellow virus/tylcv1-.jpg,Tomato leaf yellow virus,known_condition,10,29
+/kaggle/working/plantdoc_restore/PlantDoc-Dataset-5467f6012d78d1c446145d5f582da6096f852ae8/train/Apple rust leaf/cedar-apple-rust-gymnosporangium-juniperi-pustules-on-apple-leaf-lower-c99tfp.jpg,Apple rust leaf,known_condition,0,2
+/kaggle/working/plantdoc_restore/PlantDoc-Dataset-5467f6012d78d1c446145d5f582da6096f852ae8/train/Tomato leaf late blight/IMG_5368.jpg,Tomato leaf late blight,known_condition,10,24
+/kaggle/working/plantdoc_restore/PlantDoc-Dataset-5467f6012d78d1c446145d5f582da6096f852ae8/train/Potato leaf late blight/phytophthora-infestans-late-blight-or-potato-blight-on-the-haulm-of-E29H6G.jpg,Potato leaf late blight,known_condition,7,17
+/kaggle/working/plantdoc_restore/PlantDoc-Dataset-5467f6012d78d1c446145d5f582da6096f852ae8/train/Tomato leaf late blight/late_blight_drought_leavescuux1200.jpg,Tomato leaf late blight,known_condition,10,24
+/kaggle/working/plantdoc_restore/PlantDoc-Dataset-5467f6012d78d1c446145d5f582da6096f852ae8/train/Potato leaf late blight/Potato-late-blight-in-field-trial-1.jpg,Potato leaf late blight,known_condition,7,17
+/kaggle/working/plantdoc_restore/PlantDoc-Dataset-5467f6012d78d1c446145d5f582da6096f852ae8/train/Bell_pepper leaf spot/FO3zR.jpg,Bell_pepper leaf spot,known_condition,6,15
+/kaggle/working/plantdoc_restore/PlantDoc-Dataset-5467f6012d78d1c446145d5f582da6096f852ae8/train/Bell_pepper leaf spot/Bacterial-spot-symptoms-on-pepper-leaves-for-web.jpg,Bell_pepper leaf spot,known_condition,6,15
+/kaggle/working/plantdoc_restore/PlantDoc-Dataset-5467f6012d78d1c446145d5f582da6096f852ae8/train/Tomato leaf bacterial spot/bact-spot-leaf-big.jpg,Tomato leaf bacterial spot,known_condition,10,22
+/kaggle/working/plantdoc_restore/PlantDoc-Dataset-5467f6012d78d1c446145d5f582da6096f852ae8/train/Tomato Early blight leaf/early-blight-or-target-spot-alternaria-solani-lesions-on-a-tomato-BY9J8R.jpg,Tomato Early blight leaf,unknown_disease,10,-1
+/kaggle/working/plantdoc_restore/PlantDoc-Dataset-5467f6012d78d1c446145d5f582da6096f852ae8/train/Corn rust leaf/southern-rust-lower-side.jpg,Corn rust leaf,known_condition,2,6
+/kaggle/working/plantdoc_restore/PlantDoc-Dataset-5467f6012d78d1c446145d5f582da6096f852ae8/train/Peach leaf/Dwarf-Red-Leaf-Peach-leaves-closeup.jpg,Peach leaf,known_condition,5,14
+/kaggle/working/plantdoc_restore/PlantDoc-Dataset-5467f6012d78d1c446145d5f582da6096f852ae8/train/Bell_pepper leaf/951d30.jpg,Bell_pepper leaf,known_condition,6,16
+/kaggle/working/plantdoc_restore/PlantDoc-Dataset-5467f6012d78d1c446145d5f582da6096f852ae8/train/Cherry leaf/1b9155649757248759cdbe7d83cc94c0.jpg,Cherry leaf,known_condition,1,5
+/kaggle/working/plantdoc_restore/PlantDoc-Dataset-5467f6012d78d1c446145d5f582da6096f852ae8/train/Tomato leaf bacterial spot/tomato_xanthomonas_foliage.jpg,Tomato leaf bacterial spot,known_condition,10,22
+/kaggle/working/plantdoc_restore/PlantDoc-Dataset-5467f6012d78d1c446145d5f582da6096f852ae8/train/Squash Powdery mildew leaf/pm-001.jpg,Squash Powdery mildew leaf,known_condition,8,19
+/kaggle/working/plantdoc_restore/PlantDoc-Dataset-5467f6012d78d1c446145d5f582da6096f852ae8/train/Tomato leaf/L.peruv-assort.jpg,Tomato leaf,known_condition,10,30
+/kaggle/working/plantdoc_restore/PlantDoc-Dataset-5467f6012d78d1c446145d5f582da6096f852ae8/train/Squash Powdery mildew leaf/IMG_4003.jpg,Squash Powdery mildew leaf,known_condition,8,19
+/kaggle/working/plantdoc_restore/PlantDoc-Dataset-5467f6012d78d1c446145d5f582da6096f852ae8/train/Peach leaf/Peach-Leaf.jpg,Peach leaf,known_condition,5,14
+/kaggle/working/plantdoc_restore/PlantDoc-Dataset-5467f6012d78d1c446145d5f582da6096f852ae8/train/Corn Gray leaf spot/grayspot.jpg,Corn Gray leaf spot,unknown_disease,2,-1
+/kaggle/working/plantdoc_restore/PlantDoc-Dataset-5467f6012d78d1c446145d5f582da6096f852ae8/train/Apple rust leaf/2-Rust-induced-leaf-scorch-1fpa6c3.jpg,Apple rust leaf,known_condition,0,2
+/kaggle/working/plantdoc_restore/PlantDoc-Dataset-5467f6012d78d1c446145d5f582da6096f852ae8/train/Peach leaf/depositphotos_88236122-stock-photo-peach-leaf-isolated-on-white.jpg,Peach leaf,known_condition,5,14
+/kaggle/working/plantdoc_restore/PlantDoc-Dataset-5467f6012d78d1c446145d5f582da6096f852ae8/train/Potato leaf late blight/Late-blight-leaves_261x240.jpg,Potato leaf late blight,known_condition,7,17
+/kaggle/working/plantdoc_restore/PlantDoc-Dataset-5467f6012d78d1c446145d5f582da6096f852ae8/train/Apple rust leaf/cedar-apple-rest-225x300.jpg,Apple rust leaf,known_condition,0,2
+/kaggle/working/plantdoc_restore/PlantDoc-Dataset-5467f6012d78d1c446145d5f582da6096f852ae8/train/Tomato mold leaf/tomato_plants_1_original.JPG?1407178095.jpg,Tomato mold leaf,known_condition,10,25
+/kaggle/working/plantdoc_restore/PlantDoc-Dataset-5467f6012d78d1c446145d5f582da6096f852ae8/train/Peach leaf/H2c1o.jpg,Peach leaf,known_condition,5,14
+/kaggle/working/plantdoc_restore/PlantDoc-Dataset-5467f6012d78d1c446145d5f582da6096f852ae8/train/Apple leaf/closeup-red-apple-fruit-leaf-isolated-white-background-57605895.jpg,Apple leaf,known_condition,0,3
+/kaggle/working/plantdoc_restore/PlantDoc-Dataset-5467f6012d78d1c446145d5f582da6096f852ae8/train/Tomato Septoria leaf spot/septorialeafspot.jpg,Tomato Septoria leaf spot,known_condition,10,26
+/kaggle/working/plantdoc_restore/PlantDoc-Dataset-5467f6012d78d1c446145d5f582da6096f852ae8/train/Peach leaf/stock-photo-peach-leaves-isolated-on-white-background-298277570.jpg,Peach leaf,known_condition,5,14
+/kaggle/working/plantdoc_restore/PlantDoc-Dataset-5467f6012d78d1c446145d5f582da6096f852ae8/train/Tomato leaf late blight/LBleaf2INIA_0.jpg,Tomato leaf late blight,known_condition,10,24
+/kaggle/working/plantdoc_restore/PlantDoc-Dataset-5467f6012d78d1c446145d5f582da6096f852ae8/train/Tomato Septoria leaf spot/tomato_V8.jpg,Tomato Septoria leaf spot,known_condition,10,26
+/kaggle/working/plantdoc_restore/PlantDoc-Dataset-5467f6012d78d1c446145d5f582da6096f852ae8/train/Tomato leaf late blight/late_blight_2013_longisland2x1200.jpg,Tomato leaf late blight,known_condition,10,24
+/kaggle/working/plantdoc_restore/PlantDoc-Dataset-5467f6012d78d1c446145d5f582da6096f852ae8/train/Bell_pepper leaf/DSC04477.JPG.jpg,Bell_pepper leaf,known_condition,6,16
+/kaggle/working/plantdoc_restore/PlantDoc-Dataset-5467f6012d78d1c446145d5f582da6096f852ae8/train/Tomato Early blight leaf/ealryblight.jpg,Tomato Early blight leaf,unknown_disease,10,-1
+/kaggle/working/plantdoc_restore/PlantDoc-Dataset-5467f6012d78d1c446145d5f582da6096f852ae8/train/Potato leaf early blight/early-blight-2.jpg,Potato leaf early blight,unknown_disease,7,-1
+/kaggle/working/plantdoc_restore/PlantDoc-Dataset-5467f6012d78d1c446145d5f582da6096f852ae8/train/Potato leaf early blight/36-early-blight-concentric-rings.jpg,Potato leaf early blight,unknown_disease,7,-1
+/kaggle/working/plantdoc_restore/PlantDoc-Dataset-5467f6012d78d1c446145d5f582da6096f852ae8/train/Tomato Septoria leaf spot/Tomato+Problems+Septoria+Leaf+Spot.jpg,Tomato Septoria leaf spot,known_condition,10,26
+/kaggle/working/plantdoc_restore/PlantDoc-Dataset-5467f6012d78d1c446145d5f582da6096f852ae8/train/Apple rust leaf/thumb-20130802_112143.jpg,Apple rust leaf,known_condition,0,2
+/kaggle/working/plantdoc_restore/PlantDoc-Dataset-5467f6012d78d1c446145d5f582da6096f852ae8/train/Cherry leaf/CHERRY_CHOKE_leaves.jpg,Cherry leaf,known_condition,1,5
+/kaggle/working/plantdoc_restore/PlantDoc-Dataset-5467f6012d78d1c446145d5f582da6096f852ae8/train/Bell_pepper leaf spot/peppers_bacterial_spot_zoom.jpg,Bell_pepper leaf spot,known_condition,6,15
+/kaggle/working/plantdoc_restore/PlantDoc-Dataset-5467f6012d78d1c446145d5f582da6096f852ae8/train/Tomato mold leaf/603-116-0.jpg,Tomato mold leaf,known_condition,10,25
+/kaggle/working/plantdoc_restore/PlantDoc-Dataset-5467f6012d78d1c446145d5f582da6096f852ae8/train/grape leaf black rot/black%20spot%20%2819%29.JPG?itok=mf4II8zq.jpg,grape leaf black rot,known_condition,3,9
+/kaggle/working/plantdoc_restore/PlantDoc-Dataset-5467f6012d78d1c446145d5f582da6096f852ae8/train/grape leaf/grape-leaves2.jpg,grape leaf,known_condition,3,11
+/kaggle/working/plantdoc_restore/PlantDoc-Dataset-5467f6012d78d1c446145d5f582da6096f852ae8/train/Corn rust leaf/corn%20rust.jpg,Corn rust leaf,known_condition,2,6
+/kaggle/working/plantdoc_restore/PlantDoc-Dataset-5467f6012d78d1c446145d5f582da6096f852ae8/train/Apple leaf/CRABAPPLE2_leaves.jpg,Apple leaf,known_condition,0,3
+/kaggle/working/plantdoc_restore/PlantDoc-Dataset-5467f6012d78d1c446145d5f582da6096f852ae8/train/Tomato leaf mosaic virus/tomato-mosaic-virus-disease-on-260nw-625499771.jpg,Tomato leaf mosaic virus,unknown_disease,10,-1
+/kaggle/working/plantdoc_restore/PlantDoc-Dataset-5467f6012d78d1c446145d5f582da6096f852ae8/train/Strawberry leaf/strawberry_plant_l1.jpg,Strawberry leaf,known_condition,9,21
+/kaggle/working/plantdoc_restore/PlantDoc-Dataset-5467f6012d78d1c446145d5f582da6096f852ae8/train/Peach leaf/stock-photo-peach-fresh-peach-with-green-leaf-isolated-on-white-background-548680618.jpg,Peach leaf,known_condition,5,14
+/kaggle/working/plantdoc_restore/PlantDoc-Dataset-5467f6012d78d1c446145d5f582da6096f852ae8/train/Potato leaf late blight/gcp_A-2_Late_Blight_of_potatoes_callout1.jpg,Potato leaf late blight,known_condition,7,17
+/kaggle/working/plantdoc_restore/PlantDoc-Dataset-5467f6012d78d1c446145d5f582da6096f852ae8/train/Tomato leaf yellow virus/tlcv-tomato-leaf-curl-virus-symptoms-on-a-glasshouse-tomato-plant-ACGAG6.jpg,Tomato leaf yellow virus,known_condition,10,29
+/kaggle/working/plantdoc_restore/PlantDoc-Dataset-5467f6012d78d1c446145d5f582da6096f852ae8/train/Bell_pepper leaf spot/bacterialspot3_600px.jpg,Bell_pepper leaf spot,known_condition,6,15
+/kaggle/working/plantdoc_restore/PlantDoc-Dataset-5467f6012d78d1c446145d5f582da6096f852ae8/train/Tomato leaf bacterial spot/CankerRhiemsFiring1-copy-50-QUALITY-16lcw30.jpg,Tomato leaf bacterial spot,known_condition,10,22
+/kaggle/working/plantdoc_restore/PlantDoc-Dataset-5467f6012d78d1c446145d5f582da6096f852ae8/train/grape leaf black rot/Black_Rot_of_Grapes1155.jpg,grape leaf black rot,known_condition,3,9

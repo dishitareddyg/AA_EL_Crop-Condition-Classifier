@@ -1,0 +1,25 @@
+{
+    "method": "negative_logsumexp_energy",
+    "rejection_rule": "reject_if_energy_greater_than_threshold",
+    "known_percentile": 95,
+    "species": {
+        "threshold": -1.7346755266189575,
+        "known_count": 317,
+        "ood_count": 275,
+        "auroc": 0.7576484083739605,
+        "aupr": 0.6902708075198313
+    },
+    "condition": {
+        "threshold": -2.0141677856445312,
+        "known_count": 317,
+        "ood_count": 60,
+        "auroc": 0.4488433228180862,
+        "aupr": 0.14384601636484867
+    },
+    "calibration_sources": {
+        "known_samples": "PlantDoc training-derived validation split",
+        "unknown_species": "PlantDoc training folders excluded from supervised training",
+        "unknown_disease": "PlantDoc held-out validation split",
+        "official_test_used": false
+    }
+}
