@@ -4,12 +4,8 @@ services:
     runtime: docker
     dockerfilePath: ./backend/Dockerfile
     dockerContext: .
-    plan: standard
+    plan: free
     healthCheckPath: /api/health
-    disk:
-      name: agrivision-data
-      mountPath: /data
-      sizeGB: 10
     envVars:
       - key: AGRI_MODEL_DIR
         value: /srv/model
