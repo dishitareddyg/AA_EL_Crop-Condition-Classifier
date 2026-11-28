@@ -1,0 +1,42 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --background: 60 20% 97%; --foreground: 160 15% 10%; --card: 0 0% 100%; --muted: 150 10% 94%;
+  --muted-foreground: 160 6% 38%; --border: 150 10% 87%; --primary: 152 55% 22%; --primary-foreground: 60 20% 97%;
+  --accent: 78 45% 45%; --success: 152 60% 28%; --warning: 36 90% 36%; --danger: 350 65% 42%; --info: 205 70% 38%;
+  --glow-1: 152 55% 45%; --glow-2: 78 55% 55%; --grid: 152 30% 30%;
+}
+[data-theme="dark"] {
+  --background: 160 12% 6%; --foreground: 60 15% 93%; --card: 160 9% 9.5%; --muted: 160 8% 13%;
+  --muted-foreground: 150 6% 65%; --border: 160 8% 17%; --primary: 152 50% 46%; --primary-foreground: 160 20% 6%;
+  --accent: 78 50% 58%; --success: 152 55% 52%; --warning: 40 90% 62%; --danger: 350 80% 68%; --info: 205 80% 68%;
+  --glow-1: 152 60% 35%; --glow-2: 78 50% 35%; --grid: 152 40% 60%;
+}
+html { color-scheme: light; }
+[data-theme="dark"] { color-scheme: dark; }
+body { background: hsl(var(--background)); color: hsl(var(--foreground)); font-feature-settings: "cv11", "ss01"; -webkit-font-smoothing: antialiased; }
+* { border-color: hsl(var(--border)); }
+:focus-visible { outline: 2px solid hsl(var(--primary)); outline-offset: 2px; border-radius: 6px; }
+
+/* ---- background effects: decorative only, behind everything, never over content ---- */
+.fx-layer { position: fixed; inset: 0; z-index: 0; pointer-events: none; overflow: hidden; }
+.fx-grid { position: absolute; inset: 0; opacity: .07;
+  background-image: linear-gradient(hsl(var(--grid)) 1px, transparent 1px), linear-gradient(90deg, hsl(var(--grid)) 1px, transparent 1px);
+  background-size: 56px 56px; mask-image: radial-gradient(ellipse at 50% 30%, #000 20%, transparent 75%); }
+.fx-blob { position: absolute; width: 55vmax; height: 55vmax; border-radius: 50%; filter: blur(90px); opacity: .16; will-change: transform; }
+.fx-blob.a { background: hsl(var(--glow-1)); top: -25vmax; left: -15vmax; animation: drift1 38s ease-in-out infinite alternate; }
+.fx-blob.b { background: hsl(var(--glow-2)); bottom: -30vmax; right: -20vmax; opacity: .12; animation: drift2 46s ease-in-out infinite alternate; }
+[data-theme="dark"] .fx-blob { opacity: .22; }
+@keyframes drift1 { to { transform: translate3d(14vmax, 10vmax, 0) scale(1.1); } }
+@keyframes drift2 { to { transform: translate3d(-12vmax, -8vmax, 0) scale(1.08); } }
+@media (prefers-reduced-motion: reduce) {
+  .fx-blob { animation: none !important; }
+  .animate-fade-up { animation: none !important; }
+  * { scroll-behavior: auto !important; }
+}
+.card-surface { background: hsl(var(--card) / .92); border: 1px solid hsl(var(--border)); border-radius: 14px; box-shadow: 0 1px 2px hsl(160 20% 10% / .04); }
+.skeleton { background: linear-gradient(90deg, hsl(var(--muted)), hsl(var(--border)), hsl(var(--muted))); background-size: 200% 100%; animation: sk 1.4s infinite; border-radius: 8px; }
+@keyframes sk { to { background-position: -200% 0; } }
+@media (prefers-reduced-motion: reduce) { .skeleton { animation: none; } }

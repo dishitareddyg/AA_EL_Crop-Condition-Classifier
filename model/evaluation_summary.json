@@ -1,0 +1,49 @@
+{
+  "model": "Candidate A",
+  "architecture": "MultiTaskEfficientNet / EfficientNet-B0",
+  "adaptation": {
+    "dataset": "PlantDoc",
+    "method": "Frozen backbone; trainable classification heads",
+    "best_epoch": 18
+  },
+  "classification": {
+    "plantdoc_official_test": {
+      "species_accuracy": 0.8081,
+      "species_macro_f1": 0.7051,
+      "condition_accuracy": 0.5988,
+      "condition_macro_f1": 0.3573
+    },
+    "plantvillage_test": {
+      "species_accuracy": 0.9086,
+      "species_macro_f1": 0.8524,
+      "condition_accuracy": 0.8909,
+      "condition_macro_f1": 0.8133
+    }
+  },
+  "ood": {
+    "species": {
+      "method": "Energy",
+      "threshold": -1.7346755266189575,
+      "plantdoc_test_auroc": 0.7051,
+      "plantdoc_test_aupr": 0.3698,
+      "plantdoc_test_fpr95": 0.8838,
+      "plantdoc_test_unknown_rejection": 0.3846
+    },
+    "condition": {
+      "method": "Prototype distance",
+      "threshold": 0.4857742488384247,
+      "prototype_classes": 19,
+      "total_condition_classes": 31,
+      "plantdoc_test_auroc": 0.515,
+      "plantdoc_test_aupr": 0.1637,
+      "plantdoc_test_fpr95": 0.8443,
+      "plantdoc_test_unknown_rejection": 0.0
+    }
+  },
+  "parity_check": {
+    "passed": true,
+    "max_absolute_difference_species_logits": 0.0,
+    "max_absolute_difference_condition_logits": 0.0,
+    "max_absolute_difference_features": 0.0
+  }
+}

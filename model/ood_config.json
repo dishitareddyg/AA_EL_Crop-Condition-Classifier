@@ -1,0 +1,56 @@
+{
+  "species": {
+    "method": "Energy",
+    "threshold": -1.7346755266189575,
+    "known_samples": 317,
+    "unknown_samples": 275,
+    "known_rejection_rate": 0.050473186119873815,
+    "known_acceptance_rate": 0.9495268138801262,
+    "unknown_rejection_rate": 0.18181818181818182,
+    "score": "-logsumexp(logits), temperature=1",
+    "reject_if": "score > threshold"
+  },
+  "condition": {
+    "method": "Prototype distance",
+    "threshold": 0.4857742488384247,
+    "known_samples": 317,
+    "unknown_samples": 60,
+    "known_rejection_rate": 0.050473186119873815,
+    "known_acceptance_rate": 0.9495268138801262,
+    "unknown_rejection_rate": 0.05,
+    "prototype_class_ids": [
+      0,
+      2,
+      3,
+      5,
+      6,
+      9,
+      11,
+      14,
+      15,
+      16,
+      17,
+      19,
+      21,
+      22,
+      24,
+      25,
+      26,
+      29,
+      30
+    ],
+    "prototype_count": 19,
+    "score": "1 - maximum cosine similarity",
+    "reject_if": "score > threshold"
+  },
+  "model": {
+    "architecture": "MultiTaskEfficientNet",
+    "backbone": "EfficientNet-B0",
+    "input_size": [
+      224,
+      224
+    ],
+    "species_classes": 11,
+    "condition_classes": 31
+  }
+}

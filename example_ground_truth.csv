@@ -1,0 +1,6 @@
+image_path,species_label,condition_label,ood_type
+orchard/apple_001.jpg,Apple,Apple|||healthy,known
+orchard/tomato_blight_002.jpg,Tomato,Tomato|||Late_blight,known
+orchard/tomato_new_disease_003.jpg,Tomato,,unknown_condition
+other/banana_004.jpg,,,unknown_species
+other/blurry_005.jpg,,,ambiguous
