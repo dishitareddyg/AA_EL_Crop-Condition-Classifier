@@ -1,0 +1,23 @@
+services:
+  - type: web
+    name: agrivision-backend
+    runtime: docker
+    dockerfilePath: ./backend/Dockerfile
+    dockerContext: .
+    plan: standard
+    healthCheckPath: /api/health
+    disk:
+      name: agrivision-data
+      mountPath: /data
+      sizeGB: 10
+    envVars:
+      - key: AGRI_MODEL_DIR
+        value: /srv/model
+      - key: AGRI_DATA_DIR
+        value: /data
+      - key: AGRI_DEVICE
+        value: cpu
+      - key: AGRI_CORS_ORIGINS
+        value: https://frontend-2z70er6c6-samaia.vercel.app,https://frontend-one-sepia-c7wd7ahnb1.vercel.app
+      - key: AGRI_RETENTION_HOURS
+        value: 168
